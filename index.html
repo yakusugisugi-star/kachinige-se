@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>勝ち逃げSEちゃんねる公式まとめ｜AIに奪われる前に勝ち逃げする転職エージェント厳選比較【2026年版】</title>
+  <meta name="description" content="勝ち逃げSEちゃんねる公式まとめページ。AIに代替されにくい現場技術職（施工管理・フィールドエンジニア・インフラ保守）から、IT知識を活かす上流・社内SEまで厳選比較。" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #facc15;
+      --cta: #16a34a;
+      --cta-hover: #15803d;
+      --blue: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 16px 64px;
+    }
+
+    .pr-bar {
+      background: #020617;
+      color: var(--muted);
+      font-size: 11px;
+      text-align: center;
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ファーストビュー */
+    .hero {
+      padding: 28px 0 24px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(250, 204, 21, 0.4);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    /* 2択タイプ診断タブ */
+    .switcher-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+
+    .switcher-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .tab-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 10px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+      line-height: 1.35;
+    }
+
+    .tab-btn.active {
+      background: rgba(56, 189, 248, 0.14);
+      color: #ffffff;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.3);
+    }
+
+    .tab-btn small {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    /* セクション見出し */
+    .section-heading {
+      font-size: 18px;
+      font-weight: 900;
+      margin: 28px 0 14px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+    }
+
+    /* エージェントカード */
+    .agent-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .agent-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      position: relative;
+    }
+
+    .agent-card.featured {
+      border: 2px solid var(--accent);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .rank-tag {
+      background: var(--accent);
+      color: #0f172a;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .type-tag {
+      font-size: 11px;
+      color: var(--blue);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .agent-name {
+      font-size: 19px;
+      font-weight: 900;
+      margin-bottom: 6px;
+    }
+
+    .agent-catch {
+      font-size: 13px;
+      color: #e2e8f0;
+      margin-bottom: 14px;
+    }
+
+    .merit-list {
+      list-style: none;
+      background: rgba(15, 23, 42, 0.65);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+    }
+
+    .merit-list li::before {
+      content: "✔ ";
+      color: #22c55e;
+      font-weight: 900;
+    }
+
+    .cta-btn {
+      display: block;
+      width: 100%;
+      background: linear-gradient(180deg, #22c55e 0%, var(--cta) 100%);
+      color: #ffffff;
+      text-decoration: none;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 900;
+      padding: 15px 16px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.35);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--cta-hover);
+      transform: translateY(-1px);
+    }
+
+    .cta-note {
+      display: block;
+      text-align: center;
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* 比較ポイント＆FAQ */
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-top: 24px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .info-box h3 {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+
+    .faq-q {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .faq-a {
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    /* フッター（ASP審査対応：運営者情報・免責事項） */
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    footer h4 {
+      color: var(--text);
+      font-size: 13px;
+      margin: 14px 0 4px;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="pr-bar">
+    ※当ページはプロモーション（アフィリエイト広告）を含みます。各サービスの最新条件は公式サイトをご確認ください。
+  </div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="hero-badge">勝ち逃げSEちゃんねる 公式まとめ｜2026年最新</div>
+      <h1>AIに奪われる前に<span>「勝ち逃げ」</span>する<br>元SE・ホワイトカラー向け転職エージェント厳選比較</h1>
+      <p>
+        気づいた人から静かに動き始めています。<br>
+        「AI代替ゼロの現場技術職・インフラ系」へ移るルートも、<br>
+        「上流・社内SE」へ抜けるルートも、まずは<strong>無料面談で市場価値と非公開求人を確認</strong>するのが最短です。
+      </p>
+    </header>
+
+    <!-- 2択タイプ診断タブ -->
+    <section class="switcher-box">
+      <div class="switcher-title">▼ あなたに近い方向性を選んでください</div>
+      <div class="tabs">
+        <button class="tab-btn active" id="btn-field" onclick="switchTab('field')">
+          A. 現場技術職・施工管理<br>インフラ系へ移りたい
+          <small>AI代替ゼロ・人手不足で賃上げ</small>
+        </button>
+        <button class="tab-btn" id="btn-it" onclick="switchTab('it')">
+          B. IT経験を活かして<br>上流・社内SEへ逃げたい
+          <small>下流SES脱出・高単価狙い</small>
+        </button>
+      </div>
+    </section>
+
+    <!-- A: 現場技術職・施工管理・インフラ系 -->
+    <section id="panel-field">
+      <h2 class="section-heading">現場技術職・施工管理・インフラ系に強い厳選エージェント</h2>
+      <div class="agent-list">
+
+        <article class="agent-card featured">
+          <div class="card-top">
+            <span class="rank-tag">おすすめ No.1</span>
+            <span class="type-tag">建設・施工管理・DX現場特化</span>
+          </div>
+          <h3 class="agent-name">建築転職（建設・施工管理特化）</h3>
+          <p class="agent-catch">
+            働き方改革・DX化が進む大手〜中堅のホワイト施工管理求人が豊富。ITリテラシーのある元SE・ホワイトカラー経験者が高く評価されます。
+          </p>
+          <ul class="merit-list">
+            <li>完全週休2日・残業少なめのホワイト非公開求人を事前に確認できる</li>
+            <li>未経験・異業種からのキャリアチェンジ実績が豊富</li>
+            <li>オンライン無料面談でリアルな年収相場がわかる</li>
+          </ul>
+          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
+          <a href="https://kenten.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+            無料で非公開求人・年収相場を確認する ▶
+          </a>
+          <span class="cta-note">※登録・面談は完全無料／今すぐ転職する予定がなくてもOK</span>
+        </article>
+
+        <article class="agent-card">
+          <div class="card-top">
+            <span class="rank-tag">おすすめ No.2</span>
+            <span class="type-tag">製造・設備保守・フィールド系</span>
+          </div>
+          <h3 class="agent-name">メイテックネクスト（製造・技術・フィールド系特化）</h3>
+          <p class="agent-catch">
+            半導体装置・産業機器のフィールドエンジニアやメーカー設備保全など、AIブームの追い風を受けるBtoBメーカー系の安定求人に強いサービス。
+          </p>
+          <ul class="merit-list">
+            <li>SE時代のトラブル切り分け・マニュアル読解力がそのまま武器になる</li>
+            <li>大手メーカーの福利厚生・年間休日120日以上の求人多数</li>
+            <li>エンジニア出身のキャリアコンサルタントが技術目線で伴走</li>
+          </ul>
+          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
+          <a href="https://www.m-next.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+            無料で現場技術職の求人をチェックする ▶
+          </a>
+          <span class="cta-note">※登録・相談は完全無料（所要時間60秒）</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- B: IT上流・社内SE・SES脱出系 -->
+    <section id="panel-it" class="hidden">
+      <h2 class="section-heading">下流SES脱出・社内SE・上流ITに強い厳選エージェント</h2>
+      <div class="agent-list">
+
+        <article class="agent-card featured">
+          <div class="card-top">
+            <span class="rank-tag">おすすめ No.1</span>
+            <span class="type-tag">ITエンジニア専門・高年収</span>
+          </div>
+          <h3 class="agent-name">レバテックキャリア（ITエンジニア専門）</h3>
+          <p class="agent-catch">
+            単なるコーディングから抜け出し、自社開発・社内SE・AI導入推進など「AIに代替されにくい上流ポジション」を狙うなら定番。
+          </p>
+          <ul class="merit-list">
+            <li>IT業界に精通したアドバイザーが技術・市場価値を正確に査定</li>
+            <li>年収アップ事例が豊富で、企業ごとの開発体制や残業実態に詳しい</li>
+            <li>書類添削・模擬面接まで無料で徹底サポート</li>
+          </ul>
+          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
+          <a href="https://career.levtech.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+            無料でIT市場価値と非公開求人を見る ▶
+          </a>
+          <span class="cta-note">※登録・面談は完全無料／情報収集のみの利用も歓迎</span>
+        </article>
+
+        <article class="agent-card">
+          <div class="card-top">
+            <span class="rank-tag">おすすめ No.2</span>
+            <span class="type-tag">20代・第二新卒・異業種OK</span>
+          </div>
+          <h3 class="agent-name">マイナビジョブ20's（20代・異業種キャリアチェンジ）</h3>
+          <p class="agent-catch">
+            「SESを辞めてIT以外のホワイト企業やインフラ系も広く見たい」という20代・第二新卒に最適な伴走型サービス。
+          </p>
+          <ul class="merit-list">
+            <li>未経験OK・ポテンシャル採用のホワイト求人が豊富</li>
+            <li>適性診断とマンツーマン面談で自分に合う異業種が見つかる</li>
+            <li>大手マイナビグループの安心感と手厚い面接対策</li>
+          </ul>
+          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
+          <a href="https://mynavi-job20s.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+            無料でホワイト異業種求人を見てみる ▶
+          </a>
+          <span class="cta-note">※登録・面談は完全無料</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 失敗しないコツ -->
+    <section class="info-box">
+      <h3>💡 失敗しないエージェント活用のコツ</h3>
+      <p>
+        転職エージェントは<strong>「1社だけ」ではなく「現場系特化＋IT特化」のように2社ほど併用して無料面談を受ける</strong>のがおすすめです。
+        比較することで「自分が現場系に行った場合の年収」と「IT側に残った場合の年収」を客観的に並べられ、後悔のない判断ができます。
+      </p>
+    </section>
+
+    <!-- FAQ -->
+    <h2 class="section-heading">よくある質問</h2>
+    <div class="faq-item">
+      <div class="faq-q">Q. 今すぐ転職する気はなくても無料面談して大丈夫ですか？</div>
+      <div class="faq-a">
+        A. はい、問題ありません。「まずは自分の市場価値と、どんなホワイト求人があるか知りたい」という情報収集目的で利用する方が大半です。
+      </div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Q. デスクワーク（SE）しか経験がなくても現場技術職に行けますか？</div>
+      <div class="faq-a">
+        A. 十分に可能です。建設・設備・製造の現場ではDX化と人手不足が同時に進んでおり、PCスキルや論理的な切り分け能力を持つ元SEは未経験枠でも高く評価される傾向があります。
+      </div>
+    </div>
+
+    <!-- 運営者情報・免責事項（ASP審査対策） -->
+    <footer>
+      <h4>運営者情報</h4>
+      <p>運営メディア：勝ち逃げSEちゃんねる（公式まとめページ）<br>
+      お問い合わせ：yakusugisugi@gmail.com</p>
+
+      <h4>広告表記・免責事項</h4>
+      <p>
+        当サイトはアフィリエイトプログラムにより各転職支援サービスを紹介しています。紹介している年収目安や市場動向は公開データ・調査傾向をもとにした一般的な情報であり、個別の採用条件や待遇を保証するものではありません。お申し込みの際は、必ず遷移先の公式サイトにて最新情報をご確認ください。
+      </p>
+
+      <h4>プライバシーポリシー</h4>
+      <p>
+        当サイトでは、アクセス解析およびアフィリエイト成果計測のためにCookieを使用する場合があります。個人を特定する情報を第三者へ無断提供することはありません。
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    function switchTab(type) {
+      const btnField = document.getElementById("btn-field");
+      const btnIt = document.getElementById("btn-it");
+      const panelField = document.getElementById("panel-field");
+      const panelIt = document.getElementById("panel-it");
+
+      if (type === "field") {
+        btnField.classList.add("active");
+        btnIt.classList.remove("active");
+        panelField.classList.remove("hidden");
+        panelIt.classList.add("hidden");
+      } else {
+        btnIt.classList.add("active");
+        btnField.classList.remove("active");
+        panelIt.classList.remove("hidden");
+        panelField.classList.add("hidden");
+      }
+    }
+  </script>
+</body>
+</html>
