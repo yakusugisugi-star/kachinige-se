@@ -50,8 +50,38 @@
 
     /* ファーストビュー */
     .hero {
-      padding: 28px 0 24px;
+      position: relative;
+      overflow: hidden;
+      padding: 36px 18px 28px;
+      margin: 16px -16px 20px;
       text-align: center;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(circle at 50% 35%, rgba(11, 17, 32, 0.62) 0%, rgba(11, 17, 32, 0.92) 72%, rgba(11, 17, 32, 1) 100%),
+        url("./icon.jpg") center 22% / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(11, 17, 32, 0.25) 0%, rgba(11, 17, 32, 0.88) 100%);
+      pointer-events: none;
+    }
+
+    .hero > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      box-shadow: 0 6px 20px rgba(250, 204, 21, 0.3);
+      margin-bottom: 10px;
     }
 
     .hero-badge {
@@ -315,6 +345,7 @@
 
   <div class="container">
     <header class="hero">
+      <img src="./icon.jpg" alt="勝ち逃げSEちゃんねる" class="hero-avatar" /><br />
       <div class="hero-badge">勝ち逃げSEちゃんねる 公式まとめ｜2026年最新</div>
       <h1>AIに奪われる前に<span>「勝ち逃げ」</span>する<br>元SE・ホワイトカラー向け転職エージェント厳選比較</h1>
       <p>
