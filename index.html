@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>勝ち逃げSEちゃんねる公式まとめ｜AIに奪われる前に逃げ道の相場を偵察する転職比較【2026年版】</title>
   <meta name="description" content="勝ち逃げSEちゃんねる公式まとめページ。いきなり辞める必要なし。AI代替ゼロの現場技術職・施工管理・製造系から、上流IT・スカウト型まで元SE向けの厳選エージェントを比較。" />
+  <!-- ▼ GA4アクセス解析（測定IDを取得したら G-XXXXXXXXXX を差し替えて有効化） -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
   <style>
     :root {
       --bg: #0b1120;
@@ -670,6 +680,20 @@
           msg.textContent = "⚠️ 黄色信号（1項目該当）：今のうちに無料査定・スカウト登録で「いつでも逃げられるカード」を持っておくのが合理的です。";
         } else {
           msg.textContent = "💡 まずは「現場技術職ルート」と「IT上流・スカウトルート」のどちらか1社を無料確認するだけで、逃げ道の相場が一気に明確になります。";
+        }
+      });
+    });
+    document.querySelectorAll(".cta-btn").forEach((btn, idx) => {
+      btn.addEventListener("click", () => {
+        const params = new URLSearchParams(window.location.search);
+        const src = params.get("src") || "direct";
+        const label = btn.closest(".agent-card")?.querySelector(".agent-name")?.textContent?.trim() || "cta_" + idx;
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "asp_cta_click", {
+            event_category: "affiliate",
+            event_label: label,
+            traffic_source: src
+          });
         }
       });
     });
