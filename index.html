@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>勝ち逃げSEちゃんねる公式まとめ｜AIに奪われる前に勝ち逃げする転職エージェント厳選比較【2026年版】</title>
-  <meta name="description" content="勝ち逃げSEちゃんねる公式まとめページ。AIに代替されにくい現場技術職（施工管理・フィールドエンジニア・インフラ保守）から、IT知識を活かす上流・社内SEまで厳選比較。" />
+  <title>勝ち逃げSEちゃんねる公式まとめ｜AIに奪われる前に逃げ道の相場を偵察する転職比較【2026年版】</title>
+  <meta name="description" content="勝ち逃げSEちゃんねる公式まとめページ。いきなり辞める必要なし。AI代替ゼロの現場技術職・施工管理・製造系から、上流IT・スカウト型まで元SE向けの厳選エージェントを比較。" />
   <style>
     :root {
       --bg: #0b1120;
@@ -14,6 +14,7 @@
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #facc15;
+      --danger: #ef4444;
       --cta: #16a34a;
       --cta-hover: #15803d;
       --blue: #38bdf8;
@@ -68,7 +69,7 @@
     }
 
     .pr-bar {
-      background: #020617;
+      background: rgba(2, 6, 23, 0.92);
       color: var(--muted);
       font-size: 11px;
       text-align: center;
@@ -79,7 +80,7 @@
     /* ファーストビュー */
     .hero {
       position: relative;
-      padding: 36px 8px 26px;
+      padding: 30px 8px 18px;
       text-align: center;
       text-shadow: 0 2px 14px rgba(2, 6, 23, 0.9);
     }
@@ -96,21 +97,21 @@
 
     .hero-badge {
       display: inline-block;
-      background: rgba(250, 204, 21, 0.15);
+      background: rgba(250, 204, 21, 0.16);
       color: var(--accent);
-      border: 1px solid rgba(250, 204, 21, 0.4);
+      border: 1px solid rgba(250, 204, 21, 0.45);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 800;
       padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .hero h1 {
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 900;
       line-height: 1.35;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .hero h1 span {
@@ -118,27 +119,110 @@
     }
 
     .hero p {
-      font-size: 14px;
-      color: var(--muted);
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+
+    /* 3行セルフ危険度チェック（自分事化トリガー） */
+    .check-box {
+      background: rgba(17, 24, 39, 0.88);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(239, 68, 68, 0.55);
+      border-radius: 14px;
+      padding: 16px;
+      margin: 16px 0 18px;
+    }
+
+    .check-title {
+      font-size: 13px;
+      font-weight: 900;
+      color: #fca5a5;
+      margin-bottom: 10px;
+    }
+
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: #f1f5f9;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 9px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .check-item input {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .check-alert {
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--accent);
+      background: rgba(250, 204, 21, 0.12);
+      border-left: 4px solid var(--accent);
+      padding: 8px 10px;
+      border-radius: 6px;
+    }
+
+    /* 3行ミニ比較表（SE向けの即決スペック表） */
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
       margin-bottom: 20px;
+      font-size: 12px;
+      background: rgba(17, 24, 39, 0.88);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .mini-table th,
+    .mini-table td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .mini-table th {
+      background: rgba(2, 6, 23, 0.75);
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .mini-table tr:last-child td {
+      border-bottom: none;
     }
 
     /* 2択タイプ診断タブ */
     .switcher-box {
-      background: rgba(17, 24, 39, 0.84);
+      background: rgba(17, 24, 39, 0.86);
       backdrop-filter: blur(6px);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 16px;
-      margin-bottom: 24px;
+      padding: 14px;
+      margin-bottom: 20px;
     }
 
     .switcher-title {
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--blue);
       text-align: center;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .tabs {
@@ -152,7 +236,7 @@
       color: var(--muted);
       border: 2px solid var(--border);
       border-radius: 12px;
-      padding: 12px 10px;
+      padding: 12px 8px;
       font-size: 13px;
       font-weight: 800;
       cursor: pointer;
@@ -162,7 +246,7 @@
     }
 
     .tab-btn.active {
-      background: rgba(56, 189, 248, 0.14);
+      background: rgba(56, 189, 248, 0.16);
       color: #ffffff;
       border-color: var(--blue);
       box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.3);
@@ -171,16 +255,16 @@
     .tab-btn small {
       display: block;
       font-size: 11px;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--accent);
       margin-top: 4px;
     }
 
     /* セクション見出し */
     .section-heading {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 900;
-      margin: 28px 0 14px;
+      margin: 22px 0 12px;
       padding-left: 12px;
       border-left: 4px solid var(--accent);
     }
@@ -189,15 +273,15 @@
     .agent-list {
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 16px;
     }
 
     .agent-card {
-      background: rgba(30, 41, 59, 0.86);
+      background: rgba(30, 41, 59, 0.88);
       backdrop-filter: blur(6px);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 20px 18px;
+      padding: 18px 16px;
       position: relative;
     }
 
@@ -232,7 +316,7 @@
     }
 
     .agent-name {
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 900;
       margin-bottom: 6px;
     }
@@ -240,25 +324,33 @@
     .agent-catch {
       font-size: 13px;
       color: #e2e8f0;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .merit-list {
       list-style: none;
-      background: rgba(15, 23, 42, 0.65);
+      background: rgba(15, 23, 42, 0.72);
       border-radius: 12px;
-      padding: 12px 14px;
-      margin-bottom: 16px;
+      padding: 12px 13px;
+      margin-bottom: 14px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      font-size: 13px;
+      gap: 7px;
+      font-size: 12.5px;
     }
 
     .merit-list li::before {
       content: "✔ ";
       color: #22c55e;
       font-weight: 900;
+    }
+
+    .micro-copy {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 6px;
     }
 
     .cta-btn {
@@ -268,11 +360,11 @@
       color: #ffffff;
       text-decoration: none;
       text-align: center;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 900;
-      padding: 15px 16px;
+      padding: 15px 14px;
       border-radius: 12px;
-      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.35);
+      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.38);
       transition: transform 0.15s ease, background 0.15s ease;
     }
 
@@ -286,65 +378,48 @@
       text-align: center;
       font-size: 11px;
       color: var(--muted);
-      margin-top: 8px;
+      margin-top: 7px;
     }
 
     .hidden {
       display: none;
     }
 
-    /* 比較ポイント＆FAQ */
-    .info-box {
-      background: rgba(17, 24, 39, 0.86);
-      backdrop-filter: blur(6px);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      margin-top: 24px;
-      font-size: 13px;
-      color: #cbd5e1;
-    }
-
-    .info-box h3 {
-      font-size: 15px;
-      color: var(--text);
-      margin-bottom: 8px;
-    }
-
+    /* FAQ */
     .faq-item {
-      background: rgba(17, 24, 39, 0.86);
+      background: rgba(17, 24, 39, 0.88);
       backdrop-filter: blur(6px);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 12px;
+      padding: 15px;
+      margin-bottom: 10px;
     }
 
     .faq-q {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 800;
       color: var(--accent);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .faq-a {
-      font-size: 13px;
+      font-size: 12.5px;
       color: #cbd5e1;
     }
 
     /* フッター（ASP審査対応：運営者情報・免責事項） */
     footer {
-      margin-top: 40px;
-      padding-top: 24px;
+      margin-top: 36px;
+      padding-top: 20px;
       border-top: 1px solid var(--border);
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
     }
 
     footer h4 {
       color: var(--text);
-      font-size: 13px;
-      margin: 14px 0 4px;
+      font-size: 12.5px;
+      margin: 12px 0 4px;
     }
 
     footer p {
@@ -360,151 +435,190 @@
   <div class="container">
     <header class="hero">
       <img src="./icon.jpg" alt="勝ち逃げSEちゃんねる" class="hero-avatar" /><br />
-      <div class="hero-badge">勝ち逃げSEちゃんねる 公式まとめ｜2026年最新</div>
-      <h1>AIに奪われる前に<span>「勝ち逃げ」</span>する<br>元SE・ホワイトカラー向け転職エージェント厳選比較</h1>
+      <div class="hero-badge">勝ち逃げSEちゃんねる 公式まとめ</div>
+      <h1>動画を見て<span>「俺のことだ…」</span>と<br>少しでもゾッとしたSEへ</h1>
       <p>
-        気づいた人から静かに動き始めています。<br>
-        「AI代替ゼロの現場技術職・インフラ系」へ移るルートも、<br>
-        「上流・社内SE」へ抜けるルートも、まずは<strong>無料面談で市場価値と非公開求人を確認</strong>するのが最短です。
+        いきなり会社を辞める必要はありません。<br>
+        手遅れになる前に、まずは<strong>「自分の市場価値」と「逃げ道のリアルな相場」だけ</strong>無料で偵察しておきましょう。
       </p>
     </header>
 
+    <!-- 3行セルフ危険度チェック -->
+    <section class="check-box">
+      <div class="check-title">▼ 1つでも当てはまったら「今すぐ偵察」推奨</div>
+      <div class="check-list">
+        <label class="check-item">
+          <input type="checkbox" class="risk-check" />
+          <span>単純実装・保守・ボタンポチポチ作業が業務の大半を占めている</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" class="risk-check" />
+          <span>内心「自分の仕事、あと数年でAIに置き換わるかも」と焦っている</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" class="risk-check" />
+          <span>2年以上基本給が上がっていない、または生活残業に頼っている</span>
+        </label>
+      </div>
+      <div class="check-alert" id="risk-msg">
+        💡 まずは「現場技術職ルート」と「IT上流・スカウトルート」のどちらか1社を無料確認するだけで、逃げ道の相場が一気に明確になります。
+      </div>
+    </section>
+
+    <!-- 3行ミニ比較表 -->
+    <table class="mini-table">
+      <thead>
+        <tr>
+          <th>逃げ道ルート</th>
+          <th>AI代替耐性</th>
+          <th>向いている人</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>A. 現場・製造・建設DX</strong></td>
+          <td><strong>◎ ほぼゼロ</strong></td>
+          <td>コード疲れ・未経験から高待遇の物理インフラ側へ移りたい人</td>
+        </tr>
+        <tr>
+          <td><strong>B. IT上流・スカウト</strong></td>
+          <td><strong>○ 高め</strong></td>
+          <td>まずは今のSE経験で「いくらオファーが来るか」相場を知りたい人</td>
+        </tr>
+      </tbody>
+    </table>
+
     <!-- 2択タイプ診断タブ -->
     <section class="switcher-box">
-      <div class="switcher-title">▼ あなたに近い方向性を選んでください</div>
+      <div class="switcher-title">▼ 偵察したいルートをタップしてください</div>
       <div class="tabs">
         <button class="tab-btn active" id="btn-field" onclick="switchTab('field')">
-          A. 現場技術職・施工管理<br>インフラ系へ移りたい
-          <small>AI代替ゼロ・人手不足で賃上げ</small>
+          A. 現場技術職・製造<br>建設DXへ逃げる
+          <small>未経験OK・AI代替ゼロ</small>
         </button>
         <button class="tab-btn" id="btn-it" onclick="switchTab('it')">
-          B. IT経験を活かして<br>上流・社内SEへ逃げたい
-          <small>下流SES脱出・高単価狙い</small>
+          B. IT経験を活かして<br>上流・市場価値を測る
+          <small>登録60秒・高単価オファー</small>
         </button>
       </div>
     </section>
 
-    <!-- A: 現場技術職・施工管理・インフラ系 -->
+    <!-- A: 現場技術職・製造・建設DX -->
     <section id="panel-field">
-      <h2 class="section-heading">現場技術職・施工管理・インフラ系に強い厳選エージェント</h2>
+      <h2 class="section-heading">A. 現場技術職・製造・建設DXの厳選ルート</h2>
       <div class="agent-list">
 
         <article class="agent-card featured">
           <div class="card-top">
-            <span class="rank-tag">おすすめ No.1</span>
-            <span class="type-tag">建設・施工管理・DX現場特化</span>
+            <span class="rank-tag">未経験OK No.1</span>
+            <span class="type-tag">工場・製造・設備系（19〜49歳）</span>
           </div>
-          <h3 class="agent-name">建築転職（建設・施工管理特化）</h3>
+          <h3 class="agent-name">工場求人ワールド（製造・設備保全特化）</h3>
           <p class="agent-catch">
-            働き方改革・DX化が進む大手〜中堅のホワイト施工管理求人が豊富。ITリテラシーのある元SE・ホワイトカラー経験者が高く評価されます。
+            「パソコン前から解放されたい」「社宅・高待遇で資産を貯めたい」元SE・ホワイトカラーに人気。未経験歓迎の大手メーカー・半導体・設備求人が豊富です。
           </p>
           <ul class="merit-list">
-            <li>完全週休2日・残業少なめのホワイト非公開求人を事前に確認できる</li>
-            <li>未経験・異業種からのキャリアチェンジ実績が豊富</li>
-            <li>オンライン無料面談でリアルな年収相場がわかる</li>
+            <li>未経験OK・年間休日120日以上・寮や社宅付きの高待遇求人が多数</li>
+            <li>手順遵守・異常切り分けなど元SEの強みが現場でそのまま活きる</li>
+            <li>Web応募後の簡単な電話確認だけで自分に合う条件をすぐ把握できる</li>
           </ul>
-          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
-          <a href="https://kenten.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
-            無料で非公開求人・年収相場を確認する ▶
+          <div class="micro-copy">＼ まずは未経験OKの好条件求人だけ無料チェック ／</div>
+          <!-- ASP承認後（s00000026992001）hrefをアフィリエイトリンクへ差し替え -->
+          <a href="https://www.worldintec.co.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+            製造・設備系の高待遇求人を無料で見てみる ▶
           </a>
-          <span class="cta-note">※登録・面談は完全無料／今すぐ転職する予定がなくてもOK</span>
+          <span class="cta-note">※利用完全無料／まずは条件確認・情報収集のみOK</span>
         </article>
 
         <article class="agent-card">
           <div class="card-top">
-            <span class="rank-tag">おすすめ No.2</span>
-            <span class="type-tag">製造・設備保守・フィールド系</span>
+            <span class="rank-tag">高年収狙い No.2</span>
+            <span class="type-tag">建設・施工管理DX特化</span>
           </div>
-          <h3 class="agent-name">メイテックネクスト（製造・技術・フィールド系特化）</h3>
+          <h3 class="agent-name">ビルドジョブ（建設業界特化エージェント）</h3>
           <p class="agent-catch">
-            半導体装置・産業機器のフィールドエンジニアやメーカー設備保全など、AIブームの追い風を受けるBtoBメーカー系の安定求人に強いサービス。
+            働き方改革とDX化が進む建設・施工管理領域の専門エージェント。ITリテラシーのある人材は現場で希少視され、年収600万〜800万円帯も視野に入ります。
           </p>
           <ul class="merit-list">
-            <li>SE時代のトラブル切り分け・マニュアル読解力がそのまま武器になる</li>
-            <li>大手メーカーの福利厚生・年間休日120日以上の求人多数</li>
-            <li>エンジニア出身のキャリアコンサルタントが技術目線で伴走</li>
+            <li>完全週休2日・残業少なめのホワイト非公開求人を事前に確認可能</li>
+            <li>業界専任のアドバイザーからリアルな労働実態・年収相場を聞ける</li>
+            <li>オンライン無料面談で「自分の経歴でいくら狙えるか」が明確になる</li>
           </ul>
-          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
-          <a href="https://www.m-next.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
-            無料で現場技術職の求人をチェックする ▶
+          <div class="micro-copy">＼ 今すぐ辞める気ゼロでOK・まずは相場だけ偵察 ／</div>
+          <!-- ASP承認後（s00000024757004）hrefをアフィリエイトリンクへ差し替え -->
+          <a href="https://build-job.com/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+            建設・施工管理DXの非公開求人を無料確認する ▶
           </a>
-          <span class="cta-note">※登録・相談は完全無料（所要時間60秒）</span>
+          <span class="cta-note">※登録・面談は完全無料／合わなければ利用終了OK</span>
         </article>
 
       </div>
     </section>
 
-    <!-- B: IT上流・社内SE・SES脱出系 -->
+    <!-- B: IT上流・スカウト市場価値確認 -->
     <section id="panel-it" class="hidden">
-      <h2 class="section-heading">下流SES脱出・社内SE・上流ITに強い厳選エージェント</h2>
+      <h2 class="section-heading">B. 下流SES脱出・IT市場価値を測る厳選ルート</h2>
       <div class="agent-list">
 
         <article class="agent-card featured">
           <div class="card-top">
-            <span class="rank-tag">おすすめ No.1</span>
-            <span class="type-tag">ITエンジニア専門・高年収</span>
+            <span class="rank-tag">現役SE定番 No.1</span>
+            <span class="type-tag">ITエンジニア専門・上流/社内SE</span>
           </div>
-          <h3 class="agent-name">レバテックキャリア（ITエンジニア専門）</h3>
+          <h3 class="agent-name">レバテックキャリア（IT・Webエンジニア専門）</h3>
           <p class="agent-catch">
-            単なるコーディングから抜け出し、自社開発・社内SE・AI導入推進など「AIに代替されにくい上流ポジション」を狙うなら定番。
+            下流SESやポチポチ運用から抜け出し、自社開発・社内SE・AI実装側へ移るなら王道。業界最大級の求人数で、自分のリアルな年収相場を一発で把握できます。
           </p>
           <ul class="merit-list">
-            <li>IT業界に精通したアドバイザーが技術・市場価値を正確に査定</li>
-            <li>年収アップ事例が豊富で、企業ごとの開発体制や残業実態に詳しい</li>
-            <li>書類添削・模擬面接まで無料で徹底サポート</li>
+            <li>IT専門アドバイザーが企業の残業・開発体制のリアルまで把握</li>
+            <li>Web登録＋簡単な経歴入力だけで市場価値と非公開求人がわかる</li>
+            <li>年収アップ実績が豊富で、上流・発注側ポジションの求人が充実</li>
           </ul>
-          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
+          <div class="micro-copy">＼ 登録60秒・まずは自分のリアルな市場価値だけ査定 ／</div>
+          <!-- ASP承認後（s00000011866006）hrefをアフィリエイトリンクへ差し替え -->
           <a href="https://career.levtech.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
-            無料でIT市場価値と非公開求人を見る ▶
+            無料でIT市場価値と非公開求人をチェックする ▶
           </a>
-          <span class="cta-note">※登録・面談は完全無料／情報収集のみの利用も歓迎</span>
+          <span class="cta-note">※完全無料／情報収集のみ・今すぐ転職しない人も利用OK</span>
         </article>
 
         <article class="agent-card">
           <div class="card-top">
-            <span class="rank-tag">おすすめ No.2</span>
-            <span class="type-tag">20代・第二新卒・異業種OK</span>
+            <span class="rank-tag">偵察最強 No.2</span>
+            <span class="type-tag">面談不要・スカウト型</span>
           </div>
-          <h3 class="agent-name">マイナビジョブ20's（20代・異業種キャリアチェンジ）</h3>
+          <h3 class="agent-name">レバテックダイレクト（ITスカウト転職）</h3>
           <p class="agent-catch">
-            「SESを辞めてIT以外のホワイト企業やインフラ系も広く見たい」という20代・第二新卒に最適な伴走型サービス。
+            「いきなり面談は面倒。まずは企業からいくらで声がかかるかだけ見たい」というSEに最適。登録して待つだけで、興味のある企業から直接スカウトが届きます。
           </p>
           <ul class="merit-list">
-            <li>未経験OK・ポテンシャル採用のホワイト求人が豊富</li>
-            <li>適性診断とマンツーマン面談で自分に合う異業種が見つかる</li>
-            <li>大手マイナビグループの安心感と手厚い面接対策</li>
+            <li>エージェント面談なしで、企業からの直接オファー年収を確認できる</li>
+            <li>現職を続けながら「いつでも逃げられるカード」を手元に持てる</li>
+            <li>気になるスカウトだけカジュアル面談で話を聞けるからノーリスク</li>
           </ul>
-          <!-- ASP承認後、hrefをアフィリエイトリンクへ差し替え -->
-          <a href="https://mynavi-job20s.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
-            無料でホワイト異業種求人を見てみる ▶
+          <div class="micro-copy">＼ 面談なし＆放置でOK・届く年収オファーだけ確認 ／</div>
+          <!-- ASP承認後（s00000011866029）hrefをアフィリエイトリンクへ差し替え -->
+          <a href="https://direct.levtech.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+            無料でスカウト登録して相場を見てみる ▶
           </a>
-          <span class="cta-note">※登録・面談は完全無料</span>
+          <span class="cta-note">※完全無料／現職バレ防止のブロック機能あり</span>
         </article>
 
       </div>
-    </section>
-
-    <!-- 失敗しないコツ -->
-    <section class="info-box">
-      <h3>💡 失敗しないエージェント活用のコツ</h3>
-      <p>
-        転職エージェントは<strong>「1社だけ」ではなく「現場系特化＋IT特化」のように2社ほど併用して無料面談を受ける</strong>のがおすすめです。
-        比較することで「自分が現場系に行った場合の年収」と「IT側に残った場合の年収」を客観的に並べられ、後悔のない判断ができます。
-      </p>
     </section>
 
     <!-- FAQ -->
-    <h2 class="section-heading">よくある質問</h2>
+    <h2 class="section-heading">偵察する前のよくある疑問</h2>
     <div class="faq-item">
-      <div class="faq-q">Q. 今すぐ転職する気はなくても無料面談して大丈夫ですか？</div>
+      <div class="faq-q">Q. 今すぐ転職する気ゼロでも登録・相談していいの？</div>
       <div class="faq-a">
-        A. はい、問題ありません。「まずは自分の市場価値と、どんなホワイト求人があるか知りたい」という情報収集目的で利用する方が大半です。
+        A. 全く問題ありません。「まずは今のスキルで狙える年収と、隠れホワイト求人の条件だけ知りたい」という偵察目的で利用する人が大半です。
       </div>
     </div>
     <div class="faq-item">
-      <div class="faq-q">Q. デスクワーク（SE）しか経験がなくても現場技術職に行けますか？</div>
+      <div class="faq-q">Q. 現場系とIT系、どっちに登録すべきか迷う…</div>
       <div class="faq-a">
-        A. 十分に可能です。建設・設備・製造の現場ではDX化と人手不足が同時に進んでおり、PCスキルや論理的な切り分け能力を持つ元SEは未経験枠でも高く評価される傾向があります。
+        A. 迷うなら<strong>A（現場・製造系）とB（ITスカウト・上流系）を1社ずつ</strong>見て比べると、自分の市場価値と年収の差が一発で客観視できるので一番後悔がありません。
       </div>
     </div>
 
@@ -545,6 +659,20 @@
         panelField.classList.add("hidden");
       }
     }
+
+    document.querySelectorAll(".risk-check").forEach((cb) => {
+      cb.addEventListener("change", () => {
+        const count = document.querySelectorAll(".risk-check:checked").length;
+        const msg = document.getElementById("risk-msg");
+        if (count >= 2) {
+          msg.textContent = "🚨 要警戒（" + count + "項目該当）：手遅れになる前に、下のA・Bどちらか1社で今すぐ逃げ道の年収相場だけ確認しておきましょう。";
+        } else if (count === 1) {
+          msg.textContent = "⚠️ 黄色信号（1項目該当）：今のうちに無料査定・スカウト登録で「いつでも逃げられるカード」を持っておくのが合理的です。";
+        } else {
+          msg.textContent = "💡 まずは「現場技術職ルート」と「IT上流・スカウトルート」のどちらか1社を無料確認するだけで、逃げ道の相場が一気に明確になります。";
+        }
+      });
+    });
   </script>
 </body>
 </html>
