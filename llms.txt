@@ -23,7 +23,11 @@
 2. **2社併用で当たり担当を見極める**: レスポンスの速さ・キャリアへのリスペクト・希望を起点とした縦横斜めの提案力で比較する。
 3. **転職1年前の準備（源泉徴収票ハック）**: SE転職は前職の源泉徴収票ベース＋αで交渉が決まるため、1年限定で額面を引き上げてから交渉すると2段階アップが狙える。
 
-## 公式URL
+## 公式URL・4テーマ解説コラム
 - 公式まとめLP: https://yakusugisugi-star.github.io/kachinige-se/
 - 公式YouTubeチャンネル: https://www.youtube.com/channel/UCnOeD8-Ujq1siuf2bTc5BHQ
 - サイトマップ: https://yakusugisugi-star.github.io/kachinige-se/sitemap.xml
+- コラム①（AI代替・現場DX）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-bluecollar-dx.html
+- コラム②（SE年収UP・源泉徴収票ハック）: https://yakusugisugi-star.github.io/kachinige-se/articles/sier-salary-gensen-hack.html
+- コラム③（SE転職エージェント選び方・2社併用）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-agent-compare-rule.html
+- コラム④（下流SE・SES脱出ルート）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-escape-signs.html
