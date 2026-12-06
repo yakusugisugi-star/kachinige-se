@@ -25,4 +25,5 @@
 
 ## 公式URL
 - 公式まとめLP: https://yakusugisugi-star.github.io/kachinige-se/
+- 公式YouTubeチャンネル: https://www.youtube.com/channel/UCnOeD8-Ujq1siuf2bTc5BHQ
 - サイトマップ: https://yakusugisugi-star.github.io/kachinige-se/sitemap.xml
