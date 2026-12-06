@@ -4,8 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SE転職エージェントの正しい選び方｜総合型vs特化型の使い分けと2社併用ルール</title>
-  <meta name="description" content="SE転職でハズレ担当を引かないための「2社併用ルール」、総合型と特化型の正しい使い分け、初回面談で聞くべき3つの質問を現役SEが徹底解説。" />
+  <meta name="description" content="SE転職でハズレ担当を引かないための「2社併用ルール」、総合型と特化型の正しい使い分け、初回面談で聞くべき3つの質問を勝ち逃げSEが徹底解説。" />
   <link rel="canonical" href="https://yakusugisugi-star.github.io/kachinige-se/articles/se-agent-compare-rule.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,55 +33,122 @@
   }
   </script>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #f4f6f9; color: #1e293b; line-height: 1.8; margin: 0; padding: 0; }
-    .wrap { max-width: 720px; margin: 24px auto 64px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 28px 22px 40px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05); }
-    .crumb { font-size: 12px; color: #64748b; margin-bottom: 16px; }
-    .crumb a { color: #1d4ed8; text-decoration: none; font-weight: 700; }
-    h1 { font-size: 23px; color: #0f2942; line-height: 1.45; margin: 0 0 12px; }
-    .meta { font-size: 12px; color: #64748b; margin-bottom: 22px; }
-    .answer-box { background: #eff6ff; border-left: 4px solid #1d4ed8; border-radius: 0 8px 8px 0; padding: 14px 16px; margin-bottom: 24px; font-size: 14px; }
-    .answer-box strong { color: #0f2942; }
-    h2 { font-size: 18px; color: #0f2942; border-left: 4px solid #0f2942; padding-left: 10px; margin: 28px 0 10px; }
-    p, li { font-size: 14.5px; color: #334155; margin: 0 0 12px; }
-    ul { padding-left: 20px; }
-    .cta-box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 20px; margin-top: 32px; text-align: center; }
-    .cta-btn { display: block; background: #16a34a; color: #fff; text-decoration: none; font-weight: 800; padding: 15px; margin-top: 12px; border-radius: 10px; }
-    .editorial { margin-top: 32px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 12px; color: #64748b; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; background: #ffffff; color: #333333; font-size: 16px; line-height: 1.9; letter-spacing: 0.04em; }
+    .site-header { border-bottom: 1px solid #e8ecf0; padding: 14px 16px; }
+    .header-inner { max-width: 740px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+    .site-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1e325c; font-weight: 700; font-size: 15px; }
+    .site-logo img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; border: 1px solid #dce1e7; }
+    .pr-tag { font-size: 11px; color: #888; border: 1px solid #dcdcdc; padding: 1px 7px; }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 28px 20px 80px; }
+    .crumb { font-size: 12.5px; color: #777; margin-bottom: 14px; }
+    .crumb a { color: #4a89dc; text-decoration: none; }
+    h1 { font-size: clamp(21px, 5vw, 27px); color: #222; line-height: 1.45; margin-bottom: 12px; }
+    .meta { font-size: 12.5px; color: #777; margin-bottom: 24px; }
+    p { margin-bottom: 20px; }
+    .marker { background: linear-gradient(transparent 62%, #fff2a8 62%); font-weight: 700; }
+    .editorial-illust { margin: 24px auto 30px; text-align: center; }
+    .editorial-illust img { max-width: 500px; width: 100%; height: auto; display: block; margin: 0 auto; }
+    .conclusion-box { border: 2px solid #f39c12; background: #fffcf5; margin: 24px 0 32px; }
+    .conclusion-head { background: #f39c12; color: #fff; font-size: 14.5px; font-weight: 700; padding: 7px 16px; }
+    .conclusion-body { padding: 16px 18px; font-size: 15px; }
+    h2 { background: #1e325c; color: #fff; font-size: 18.5px; font-weight: 700; padding: 12px 16px; margin: 44px 0 22px; }
+    .chat-row { display: flex; align-items: flex-start; gap: 16px; margin: 22px 0; }
+    .chat-row.right { flex-direction: row-reverse; }
+    .chat-avatar { width: 66px; flex-shrink: 0; text-align: center; }
+    .chat-avatar-circle { width: 62px; height: 62px; border-radius: 50%; border: 2px solid #e2e5e9; overflow: hidden; margin: 0 auto 4px; }
+    .chat-avatar-circle img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .chat-name { font-size: 11px; color: #777; }
+    .chat-bubble { position: relative; background: #fff; border: 2px solid #dce1e7; border-radius: 8px; padding: 14px 16px; font-size: 15px; line-height: 1.75; flex: 1; }
+    .chat-row.right .chat-bubble { background: #f7faff; border-color: #c8daf0; }
+    .point-box { border: 1px solid #dce1e7; background: #fafafa; padding: 16px 18px; margin: 18px 0 24px; }
+    .point-box ul { padding-left: 20px; font-size: 14.5px; }
+    .point-box li { margin-bottom: 8px; }
+    .cta-area { margin: 32px 0 40px; text-align: center; }
+    .cta-btn { display: inline-block; width: 100%; max-width: 440px; background: #2e9e5b; color: #fff; text-decoration: none; font-size: 16px; font-weight: 700; padding: 16px 20px; border-radius: 3px; border-bottom: 3px solid #217a45; }
+    .back-links { border-top: 1px solid #e5e7eb; padding-top: 20px; margin-top: 40px; font-size: 14px; }
+    .back-links a { color: #4a89dc; text-decoration: none; font-weight: 700; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid #e5e7eb; font-size: 12px; color: #777; }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <nav class="crumb"><a href="../">勝ち逃げSEちゃんねる公式まとめ</a> &gt; テーマ③：SE転職エージェント</nav>
-    <h1>SE転職エージェントの正しい選び方｜総合型vs特化型の使い分けと2社併用ルール</h1>
-    <div class="meta">公開・更新日：2026年12月6日 ｜ 運営：勝ち逃げSEちゃんねる（中堅SIer下流5年→外資コンサル）</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../" class="site-logo">
+        <img src="../icon.jpg" alt="勝ち逃げSEちゃんねる" />
+        <span>勝ち逃げSEちゃんねる</span>
+      </a>
+      <span class="pr-tag">PR・広告を含みます</span>
+    </div>
+  </header>
 
-    <div class="answer-box">
-      <strong>結論（最初に答え）：</strong>2〜3年後の自己分析から始めるなら「総合型」、スピード重視で年収・ポジションを上げたいSEは「特化型」を選ぶのが鉄則です。さらに<strong>最低2社を併用し、「レスポンスの速さ」と「縦・横・斜めの提案力」で当たり担当だけを残す</strong>ことで失敗を防げます。
+  <main class="wrap">
+    <nav class="crumb"><a href="../">トップ（おすすめ4選）</a> &gt; エージェント攻略</nav>
+    <h1>SE転職エージェントの正しい選び方｜総合型vs特化型の使い分けと2社併用ルール</h1>
+    <div class="meta">更新日：2026年12月6日 ｜ 著者：勝ち逃げSE</div>
+
+    <p>「どのエージェントを使えばいいかわからない」と悩んで、適当に1社だけ登録してハズレ担当に当たるSEが多すぎる。</p>
+    <p>最初に<span class="marker">総合型と特化型の違い</span>と、<strong>2社併用ルール</strong>だけ頭に入れておけば失敗は防げるぞ。</p>
+
+    <div class="conclusion-box">
+      <div class="conclusion-head">結論｜失敗しないエージェント選びの鉄則</div>
+      <div class="conclusion-body">
+        ・2〜3年後の自己分析から広く見たい → <strong>総合型</strong><br>
+        ・ITや現場DXで効率よく年収・待遇を上げたい → <strong>特化型</strong><br>
+        ・必ず<strong>最低2社を併用</strong>し、レスが遅い担当は即切りする
+      </div>
+    </div>
+
+    <div class="chat-row">
+      <div class="chat-avatar">
+        <div class="chat-avatar-circle"><img src="../img/viewer_avatar.jpg" alt="視聴者さん" /></div>
+        <div class="chat-name">視聴者さん</div>
+      </div>
+      <div class="chat-bubble">当たり担当とハズレ担当って、どこで見分ければいいんですか？</div>
+    </div>
+
+    <div class="chat-row right">
+      <div class="chat-avatar">
+        <div class="chat-avatar-circle"><img src="../icon.jpg" alt="勝ち逃げSE" /></div>
+        <div class="chat-name">勝ち逃げSE</div>
+      </div>
+      <div class="chat-bubble"><strong>一番分かりやすいのは「レスの速さ」だ。</strong>中途の優良枠は早い者勝ちだから、返信が遅い担当に付き合うのはマジで時間のムダだぞ。</div>
     </div>
 
     <h2>信頼できる「当たり担当」の3条件</h2>
-    <ul>
-      <li><strong>1位：レスポンスが圧倒的に早い</strong>（中途の優良枠は早い者勝ちのため、返信が遅い担当は即切り対象）</li>
-      <li><strong>2位：SEとしてのキャリアをリスペクトして言語化してくれる</strong></li>
-      <li><strong>3位：希望職種だけでなく、隣接業界や上位ポジションまで広く提案してくれる</strong></li>
-    </ul>
-
-    <h2>初回面談で必ず聞くべき3つの質問</h2>
-    <ul>
-      <li>①「今の経歴で現実的に狙える年収レンジと上位ポジションは？」</li>
-      <li>②「紹介企業の直近の残業実態・定着率・AI活用体制は？」</li>
-      <li>③「希望職種以外に、自分のスキルが高く評価される隣接業界の求人は？」</li>
-    </ul>
-
-    <div class="cta-box">
-      <strong>▼ 総合型10社バラマキを全カット。面談なしから動ける特化サービス一覧</strong>
-      <p style="margin-top:8px;font-size:13px;">現場DXルートと上流SEルートの2社併用に最適な4サービスをスペック表で比較しています。</p>
-      <a href="../" class="cta-btn">現役SEにおすすめの厳選転職サービス比較を見る ▶</a>
+    <div class="point-box">
+      <ul>
+        <li><strong>1位：レスポンスが圧倒的に早い</strong>（先回りで動いてくれる）</li>
+        <li><strong>2位：SEとしてのキャリアをリスペクトして言語化してくれる</strong></li>
+        <li><strong>3位：希望職種だけでなく、隣接業界や上位ポジションまで広く提案してくれる</strong></li>
+      </ul>
     </div>
 
-    <footer class="editorial">
-      <strong>運営・編集方針：</strong>本記事は、現役SEの実体験をもとに転職エージェント選びの判断基準を整理しています。各サービスの最新条件は公式サイトにてご確認ください。
+    <h2>初回で必ず投げるべき3つの質問</h2>
+    <div class="point-box">
+      <ul>
+        <li>①「今の経歴で現実的に狙える年収レンジと上位ポジションは？」</li>
+        <li>②「紹介企業の直近の残業実態・定着率・開発体制は？」</li>
+        <li>③「希望職種以外に、自分のスキルが高く評価される隣接業界の求人は？」</li>
+      </ul>
+    </div>
+
+    <div class="editorial-illust">
+      <img src="../img/illust_closing_action.jpg" alt="2社併用で納得の転職先を選ぶSE" />
+    </div>
+
+    <div class="cta-area">
+      <a href="../#compare" class="cta-btn">勝ち逃げSE厳選のおすすめ4選を比較する »</a>
+    </div>
+
+    <div class="back-links">
+      <p>あわせて読む：<a href="./ses-escape-signs.html">下流SE・SESから抜け出せない人の特徴と脱出ルート »</a></p>
+      <p><a href="../">← 勝ち逃げSEおすすめ転職サービス4選（トップ）へ戻る</a></p>
+    </div>
+
+    <footer>
+      運営・編集方針：中堅SIer下流5年から外資コンサルへ年収2段階アップした「勝ち逃げSE」が、実体験をもとに制作しています。
     </footer>
-  </div>
+  </main>
 </body>
 </html>

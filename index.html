@@ -110,7 +110,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* サイト上部バー（控えめなブログヘッダー） */
+    /* ヘッダー */
     .site-header {
       border-bottom: 1px solid #e8ecf0;
       padding: 14px 16px;
@@ -152,7 +152,7 @@
       white-space: nowrap;
     }
 
-    /* 記事メインカラム（真っ白1カラム・サラタメ式） */
+    /* 記事メインカラム */
     .article-wrap {
       max-width: 740px;
       margin: 0 auto;
@@ -187,21 +187,21 @@
       font-weight: 700;
     }
 
-    /* フラット挿絵（添付1枚目テイスト） */
+    /* 挿絵（意味のある文脈で配置・白背景） */
     .editorial-illust {
-      margin: 28px auto 34px;
+      margin: 26px auto 34px;
       text-align: center;
     }
 
-    .editorial-illust svg {
-      max-width: 420px;
+    .editorial-illust img {
+      max-width: 520px;
       width: 100%;
       height: auto;
       display: block;
       margin: 0 auto;
     }
 
-    /* 目次ボックス（WordPressブログ王道・角丸なし） */
+    /* 目次ボックス（角丸なし） */
     .toc-box {
       border: 1px solid #dce1e7;
       background: #fafafa;
@@ -236,7 +236,7 @@
       text-decoration: underline;
     }
 
-    /* H2：濃紺ベタ塗り・角丸なし（サラタメ式） */
+    /* H2：濃紺ベタ塗り・角丸なし */
     h2 {
       background: #1e325c;
       color: #ffffff;
@@ -247,7 +247,7 @@
       margin: 56px 0 28px;
     }
 
-    /* H3：左濃紺縦線＋水色文字・角丸なし（添付2枚目完全再現） */
+    /* H3：左濃紺縦線＋水色文字・角丸なし */
     h3.service-h3 {
       border-left: 4px solid #1e325c;
       color: #4a89dc;
@@ -258,7 +258,7 @@
       margin: 48px 0 18px;
     }
 
-    /* 吹き出し会話（添付3枚目完全再現） */
+    /* 吹き出し会話 */
     .chat-row {
       display: flex;
       align-items: flex-start;
@@ -271,20 +271,17 @@
     }
 
     .chat-avatar {
-      width: 66px;
+      width: 68px;
       flex-shrink: 0;
       text-align: center;
     }
 
     .chat-avatar-circle {
-      width: 62px;
-      height: 62px;
+      width: 64px;
+      height: 64px;
       border-radius: 50%;
       border: 2px solid #e2e5e9;
       background: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       overflow: hidden;
       margin: 0 auto 4px;
     }
@@ -293,6 +290,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
     }
 
     .chat-name {
@@ -358,7 +356,7 @@
       border-color: transparent transparent transparent #f7faff;
     }
 
-    /* 比較表（シンプル・角丸なし） */
+    /* 比較表 */
     .table-wrap {
       overflow-x: auto;
       margin: 24px 0 32px;
@@ -396,21 +394,29 @@
       text-decoration: underline;
     }
 
-    /* 添付2枚目テイスト：16:9 公式サイトプレビュー枠（角丸なし・薄グレー縁） */
+    /* 公式サイト実画面フレーム（角丸なし・薄枠線） */
     .site-preview-frame {
       border: 1px solid #e5e7eb;
       background: #f8f9fa;
-      padding: 8px 8px 14px;
+      padding: 8px;
       margin: 0 0 22px;
     }
 
-    .site-preview-frame svg {
+    .site-preview-frame img {
       width: 100%;
       height: auto;
       display: block;
+      border: 1px solid #eceff3;
     }
 
-    /* 特徴ボックス（角丸なし・細い枠線） */
+    .site-preview-cap {
+      font-size: 11.5px;
+      color: #888888;
+      text-align: right;
+      margin-top: 6px;
+    }
+
+    /* 特徴ボックス（角丸なし） */
     .point-box {
       border: 1px solid #dce1e7;
       background: #fafafa;
@@ -435,7 +441,7 @@
       margin-bottom: 6px;
     }
 
-    /* ブログ王道CTAボタン（角丸控えめ3px・フラット緑） */
+    /* CTAボタン */
     .cta-area {
       margin: 22px 0 42px;
       text-align: center;
@@ -468,34 +474,160 @@
       line-height: 1.5;
     }
 
-    /* コラム一覧（シンプルリスト） */
-    .column-list {
-      list-style: none;
-      border-top: 1px solid #e5e7eb;
-      margin: 16px 0 36px;
+    /* ブログ風コラムカード（角丸なし・読みやすいグリッド） */
+    .column-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 20px 0 36px;
     }
 
-    .column-list li {
-      border-bottom: 1px solid #e5e7eb;
-      padding: 14px 0;
+    @media (max-width: 600px) {
+      .column-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
-    .column-list a {
-      color: #4a89dc;
-      font-weight: 700;
+    .column-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #dce1e7;
+      background: #ffffff;
       text-decoration: none;
-      font-size: 15px;
+      padding: 16px 18px;
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
 
-    .column-list a:hover {
+    .column-card:hover {
+      border-color: #4a89dc;
+      background: #fafcff;
+    }
+
+    .column-cat {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffffff;
+      background: #1e325c;
+      padding: 2px 8px;
+      margin-bottom: 10px;
+    }
+
+    .column-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #222222;
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+
+    .column-excerpt {
+      font-size: 13px;
+      color: #666666;
+      line-height: 1.65;
+      margin-bottom: 12px;
+      flex: 1;
+    }
+
+    .column-more {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #4a89dc;
+    }
+
+    /* サラタメ式クロージング：結論ボックス（薄クリーム＋オレンジ帯） */
+    .closing-lead {
+      text-align: center;
+      font-weight: 700;
+      font-size: 16.5px;
+      color: #222222;
+      margin: 20px 0 22px;
+    }
+
+    .conclusion-box {
+      border: 2px solid #f39c12;
+      background: #fffcf5;
+      margin: 20px 0 28px;
+    }
+
+    .conclusion-head {
+      background: #f39c12;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 8px 16px;
+    }
+
+    .conclusion-body {
+      padding: 18px 20px;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .conclusion-note {
+      font-size: 13px;
+      color: #666666;
+      margin-bottom: 12px;
+    }
+
+    .conclusion-group {
+      margin-bottom: 16px;
+    }
+
+    .conclusion-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .conclusion-group-title {
+      font-weight: 700;
+      color: #1e325c;
+      margin-bottom: 6px;
+    }
+
+    .conclusion-links {
+      list-style: none;
+      padding-left: 6px;
+    }
+
+    .conclusion-links li {
+      margin-bottom: 6px;
+    }
+
+    .conclusion-links a {
+      color: #2563eb;
+      font-weight: 700;
       text-decoration: underline;
     }
 
-    .column-list span {
-      display: block;
-      font-size: 13px;
-      color: #666666;
-      margin-top: 3px;
+    .conclusion-links a:hover {
+      opacity: 0.8;
+    }
+
+    /* サラタメ式クロージング：大事な注意点ボックス（薄ピンク＋赤帯） */
+    .caution-box {
+      border: 2px solid #e05a47;
+      background: #fff7f6;
+      margin: 24px 0 28px;
+    }
+
+    .caution-head {
+      background: #e05a47;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 8px 16px;
+    }
+
+    .caution-body {
+      padding: 18px 20px;
+      font-size: 14.5px;
+      line-height: 1.85;
+      color: #333333;
+    }
+
+    .caution-body p:last-child {
+      margin-bottom: 0;
     }
 
     /* フッター */
@@ -539,49 +671,11 @@
     <p>中堅SIerの下流5年から外資コンサルへ年収2段階アップした、勝ち逃げSEだ。</p>
     <p>動画を見てここまで来たお前に、<span class="marker">「次のキャリアで詰まないための転職サービス」</span>だけを4つに絞って置いておく。</p>
 
-    <!-- 添付1枚目テイスト：フラット挿絵イラスト（白背景に溶け込むunDraw風） -->
-    <div class="editorial-illust" aria-hidden="true">
-      <svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg">
-        <rect width="520" height="260" fill="#ffffff" />
-        <!-- 左側：シンプルなリストUIオブジェクト -->
-        <rect x="34" y="34" width="230" height="44" fill="#ffffff" stroke="#e4e7ec" stroke-width="4" />
-        <circle cx="62" cy="56" r="12" fill="#5c6bc0" />
-        <rect x="90" y="48" width="142" height="5" fill="#5c6bc0" />
-        <rect x="90" y="59" width="142" height="5" fill="#5c6bc0" />
-
-        <rect x="34" y="100" width="230" height="44" fill="#ffffff" stroke="#e4e7ec" stroke-width="4" />
-        <circle cx="62" cy="122" r="12" fill="#cfd5dd" />
-        <rect x="90" y="114" width="142" height="5" fill="#cfd5dd" />
-        <rect x="90" y="125" width="142" height="5" fill="#cfd5dd" />
-
-        <rect x="34" y="166" width="230" height="44" fill="#ffffff" stroke="#e4e7ec" stroke-width="4" />
-        <circle cx="62" cy="188" r="12" fill="#cfd5dd" />
-        <rect x="90" y="180" width="142" height="5" fill="#cfd5dd" />
-        <rect x="90" y="191" width="142" height="5" fill="#cfd5dd" />
-
-        <!-- 右側：フラット人物イラスト -->
-        <line x1="280" y1="236" x2="490" y2="236" stroke="#3f3d56" stroke-width="2" />
-        <rect x="405" y="208" width="52" height="28" fill="#5c6bc0" />
-        <!-- 脚 -->
-        <path d="M368 148 L352 232 L366 232 L384 162 L404 208 L418 208 L402 148 Z" fill="#2f2e41" />
-        <!-- 上半身ジャケット＆シャツ -->
-        <path d="M362 96 C362 86 406 86 406 96 L414 152 L354 152 Z" fill="#575a89" />
-        <path d="M374 96 L394 96 L390 144 L378 144 Z" fill="#5c6bc0" />
-        <!-- 頭・髪 -->
-        <circle cx="384" cy="70" r="15" fill="#f2b8b5" />
-        <path d="M368 68 C368 50 400 50 400 68 L402 82 L394 82 L394 64 L374 64 L374 82 L366 82 Z" fill="#2f2e41" />
-      </svg>
-    </div>
-
-    <!-- 添付3枚目テイスト：吹き出し会話① -->
+    <!-- 吹き出し会話① -->
     <div class="chat-row">
       <div class="chat-avatar">
         <div class="chat-avatar-circle">
-          <svg width="38" height="38" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="28" cy="18" r="9" fill="#222222" />
-            <path d="M12 50 C12 36 44 36 44 50 Z" fill="#222222" />
-            <text x="42" y="24" font-size="22" font-weight="700" fill="#222222">?</text>
-          </svg>
+          <img src="./img/viewer_avatar.jpg" alt="視聴者さん" />
         </div>
         <div class="chat-name">視聴者さん</div>
       </div>
@@ -613,7 +707,8 @@
         <li><a href="#route-a">2. A. 現場DX（製造・設備・建設）のおすすめ2選</a></li>
         <li><a href="#route-b">3. B. 上流SE・スカウトのおすすめ2選</a></li>
         <li><a href="#tips">4. 失敗しないための「2社併用」のコツ</a></li>
-        <li><a href="#columns">5. 勝ち逃げSEのキャリア戦略コラム</a></li>
+        <li><a href="#columns">5. あわせて読みたい｜勝ち逃げSEの戦略コラム</a></li>
+        <li><a href="#summary">6. まとめ｜結局どれを使えばいい？</a></li>
       </ul>
     </nav>
 
@@ -621,6 +716,11 @@
     <h2 id="compare">1. まず一覧で比較｜おすすめ転職サービス4選</h2>
 
     <p>下流SEの逃げ道は大きく分けて<strong>「A. 現場DX」</strong>と<strong>「B. 上流SE・スカウト」</strong>の2つだ。</p>
+
+    <!-- 意味のあるタイミングで挿絵を配置：2つのキャリアの選択肢を見比べる -->
+    <div class="editorial-illust">
+      <img src="./img/illust_career_choice.jpg" alt="2つのキャリアの選択肢を比較するSE" />
+    </div>
 
     <div class="table-wrap">
       <table class="simple-table">
@@ -665,11 +765,7 @@
     <div class="chat-row">
       <div class="chat-avatar">
         <div class="chat-avatar-circle">
-          <svg width="38" height="38" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="32" cy="18" r="9" fill="#222222" />
-            <path d="M16 50 C16 36 48 36 48 50 Z" fill="#222222" />
-            <path d="M25 38 L32 45 L39 38 L39 49 L32 53 L25 49 Z" fill="#ffffff" />
-          </svg>
+          <img src="./img/viewer_avatar.jpg" alt="視聴者さん" />
         </div>
         <div class="chat-name">視聴者さん</div>
       </div>
@@ -701,26 +797,9 @@
     <section class="service-section" id="card-world">
       <h3 class="service-h3">工場求人ワールド</h3>
 
-      <!-- 添付2枚目テイスト：16:9 サービスビジュアル枠（A8承認後に公式バナーへ差し替え可能） -->
       <div class="site-preview-frame">
-        <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg">
-          <rect width="800" height="420" fill="#0d4f6b" />
-          <rect x="0" y="0" width="800" height="54" fill="#ffffff" />
-          <text x="30" y="34" font-family="Noto Sans JP, sans-serif" font-size="18" font-weight="700" fill="#0d4f6b">工場求人ワールド ｜ 東証プライム上場グループ運営</text>
-          <rect x="650" y="13" width="120" height="28" fill="#e6f4f1" />
-          <text x="710" y="32" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12" font-weight="700" fill="#0d4f6b">19〜49歳対象</text>
-          <text x="48" y="142" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#ffffff">未経験OK・寮費無料</text>
-          <text x="48" y="192" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#ffd966">大手製造・設備の好条件求人</text>
-          <rect x="48" y="232" width="210" height="118" fill="#ffffff" />
-          <text x="153" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">全国に家電付き寮</text>
-          <text x="153" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="30" font-weight="700" fill="#0d4f6b">約2,000ヶ所</text>
-          <rect x="276" y="232" width="210" height="118" fill="#ffffff" />
-          <text x="381" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">未経験スタート比率</text>
-          <text x="381" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="30" font-weight="700" fill="#0d4f6b">約8割</text>
-          <rect x="504" y="232" width="248" height="118" fill="#ffffff" />
-          <text x="628" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">年間休日120日以上も</text>
-          <text x="628" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="700" fill="#2e9e5b">正社員型が中心</text>
-        </svg>
+        <img src="./img/site_world.png" alt="工場求人ワールド公式サイトトップ画面" loading="lazy" />
+        <div class="site-preview-cap">出典：工場求人ワールド公式サイト</div>
       </div>
 
       <p>東証プライム上場グループ（ワールドインテック）が運営する製造・設備特化の求人サービスだ。</p>
@@ -737,7 +816,7 @@
 
       <div class="cta-area">
         <!-- ASP承認後（s00000026992001）hrefをアフィリエイトリンクへ差し替え -->
-        <a href="https://www.worldintec.co.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+        <a href="https://koujoukyujin.world/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
           工場求人ワールドの公式サイトを見る »
         </a>
         <span class="cta-caption">※利用完全無料（19〜49歳対象）／今すぐ転職しなくてもOK</span>
@@ -749,24 +828,8 @@
       <h3 class="service-h3">ビルドジョブ</h3>
 
       <div class="site-preview-frame">
-        <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg">
-          <rect width="800" height="420" fill="#1e3a5f" />
-          <rect x="0" y="0" width="800" height="54" fill="#ffffff" />
-          <text x="30" y="34" font-family="Noto Sans JP, sans-serif" font-size="18" font-weight="700" fill="#1e3a5f">ビルドジョブ ｜ 建設・施工管理DX 特化エージェント</text>
-          <rect x="650" y="13" width="120" height="28" fill="#eef3f8" />
-          <text x="710" y="32" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12" font-weight="700" fill="#1e3a5f">60歳未満対象</text>
-          <text x="48" y="142" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#ffffff">SEの工程管理が武器になる</text>
-          <text x="48" y="192" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#93c5fd">建設・施工管理DXの非公開求人</text>
-          <rect x="48" y="232" width="220" height="118" fill="#ffffff" />
-          <text x="158" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">狙える年収レンジ目安</text>
-          <text x="158" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="26" font-weight="700" fill="#1e3a5f">600〜800万円圏</text>
-          <rect x="286" y="232" width="220" height="118" fill="#ffffff" />
-          <text x="396" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">条件交渉</text>
-          <text x="396" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="700" fill="#1e3a5f">プロが全額代行</text>
-          <rect x="524" y="232" width="228" height="118" fill="#ffffff" />
-          <text x="638" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">在職中でも安心</text>
-          <text x="638" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="22" font-weight="700" fill="#2e9e5b">夜間・土日面談OK</text>
-        </svg>
+        <img src="./img/site_build.png" alt="ビルドジョブ公式サイトトップ画面" loading="lazy" />
+        <div class="site-preview-cap">出典：ビルドジョブ公式サイト</div>
       </div>
 
       <p>建設・施工管理領域に特化した専門エージェントだ。</p>
@@ -783,7 +846,7 @@
 
       <div class="cta-area">
         <!-- ASP承認後（s00000024757004）hrefをアフィリエイトリンクへ差し替え -->
-        <a href="https://build-job.com/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+        <a href="https://build-job.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
           ビルドジョブの公式サイトを見る »
         </a>
         <span class="cta-caption">※利用完全無料（60歳未満対象）／オンライン無料相談で非公開求人を確認</span>
@@ -801,24 +864,8 @@
       <h3 class="service-h3">レバテックキャリア</h3>
 
       <div class="site-preview-frame">
-        <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg">
-          <rect width="800" height="420" fill="#0c2d48" />
-          <rect x="0" y="0" width="800" height="54" fill="#ffffff" />
-          <text x="30" y="34" font-family="Noto Sans JP, sans-serif" font-size="18" font-weight="700" fill="#0c2d48">レバテックキャリア ｜ IT・Webエンジニア専門エージェント</text>
-          <rect x="630" y="13" width="140" height="28" fill="#e8f1fb" />
-          <text x="700" y="32" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">IT経験者・40代まで</text>
-          <text x="48" y="142" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#ffffff">技術用語が通じるIT専門</text>
-          <text x="48" y="192" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#7dd3fc">3人に2人が年収70万円以上UP</text>
-          <rect x="48" y="232" width="220" height="118" fill="#ffffff" />
-          <text x="158" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">年収アップ実績（公式）</text>
-          <text x="158" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="28" font-weight="700" fill="#0c2d48">70万円以上</text>
-          <rect x="286" y="232" width="220" height="118" fill="#ffffff" />
-          <text x="396" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">現場のリアルを把握</text>
-          <text x="396" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="22" font-weight="700" fill="#0c2d48">定期的な企業取材</text>
-          <rect x="524" y="232" width="228" height="118" fill="#ffffff" />
-          <text x="638" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">内定率を高める</text>
-          <text x="638" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="22" font-weight="700" fill="#2e9e5b">個社別の面接対策</text>
-        </svg>
+        <img src="./img/site_levcareer.png" alt="レバテックキャリア公式サイトトップ画面" loading="lazy" />
+        <div class="site-preview-cap">出典：レバテックキャリア公式サイト</div>
       </div>
 
       <p>IT・Webエンジニア専門の王道エージェントだ。</p>
@@ -847,24 +894,8 @@
       <h3 class="service-h3">レバテックダイレクト</h3>
 
       <div class="site-preview-frame">
-        <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg">
-          <rect width="800" height="420" fill="#1f3b5c" />
-          <rect x="0" y="0" width="800" height="54" fill="#ffffff" />
-          <text x="30" y="34" font-family="Noto Sans JP, sans-serif" font-size="18" font-weight="700" fill="#1f3b5c">レバテックダイレクト ｜ ITエンジニア専門スカウト</text>
-          <rect x="630" y="13" width="140" height="28" fill="#e8f1fb" />
-          <text x="700" y="32" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">面談なしでOK</text>
-          <text x="48" y="142" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#ffffff">まずは企業からのスカウトで</text>
-          <text x="48" y="192" font-family="Noto Sans JP, sans-serif" font-size="36" font-weight="700" fill="#a7f3d0">自分のリアルな年収相場を知る</text>
-          <rect x="48" y="232" width="220" height="118" fill="#ffffff" />
-          <text x="158" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">書類選考なし</text>
-          <text x="158" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="700" fill="#1f3b5c">面接確約スカウト</text>
-          <rect x="286" y="232" width="220" height="118" fill="#ffffff" />
-          <text x="396" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">相談なしで開始</text>
-          <text x="396" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="700" fill="#1f3b5c">エージェント不要</text>
-          <rect x="524" y="232" width="228" height="118" fill="#ffffff" />
-          <text x="638" y="274" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#555555">今の会社にバレない</text>
-          <text x="638" y="318" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="22" font-weight="700" fill="#2e9e5b">現職ブロック機能</text>
-        </svg>
+        <img src="./img/site_levdirect.png" alt="レバテックダイレクト公式サイトトップ画面" loading="lazy" />
+        <div class="site-preview-cap">出典：レバテックダイレクト公式サイト</div>
       </div>
 
       <p>企業から直接オファーが届く、ITエンジニア専門のスカウトサービスだ。</p>
@@ -881,7 +912,7 @@
 
       <div class="cta-area">
         <!-- ASP承認後（s00000011866029）hrefをアフィリエイトリンクへ差し替え -->
-        <a href="https://direct.levtech.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
+        <a href="https://levtech-direct.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
           レバテックダイレクトの公式サイトを見る »
         </a>
         <span class="cta-caption">※利用完全無料（IT経験者・40代まで対象）／本人確認後すぐスカウト受信</span>
@@ -894,11 +925,7 @@
     <div class="chat-row">
       <div class="chat-avatar">
         <div class="chat-avatar-circle">
-          <svg width="38" height="38" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="28" cy="18" r="9" fill="#222222" />
-            <path d="M12 50 C12 36 44 36 44 50 Z" fill="#222222" />
-            <text x="42" y="24" font-size="22" font-weight="700" fill="#222222">?</text>
-          </svg>
+          <img src="./img/viewer_avatar.jpg" alt="視聴者さん" />
         </div>
         <div class="chat-name">視聴者さん</div>
       </div>
@@ -929,29 +956,84 @@
       </ul>
     </div>
 
-    <!-- 5. 解説コラム -->
-    <h2 id="columns">5. 勝ち逃げSEのキャリア戦略コラム</h2>
+    <!-- 5. あわせて読みたいコラム -->
+    <h2 id="columns">5. あわせて読みたい｜勝ち逃げSEの戦略コラム</h2>
 
     <p>「そもそもどう動くべきか」をさらに深く知りたいやつは、下の解説記事も読んでおけ。</p>
 
-    <ul class="column-list">
-      <li>
-        <a href="./articles/se-bluecollar-dx.html">SEがAI時代に転職すべきブルーカラー・現場DX 3選</a>
-        <span>施工管理DX・データセンター物理保守・大手工場の設備保全を比較解説</span>
-      </li>
-      <li>
-        <a href="./articles/sier-salary-gensen-hack.html">SEが転職1年前にやるべき「源泉徴収票ハック」</a>
-        <span>SIerから外資系コンサルへ年収2段階アップした実体験ベース</span>
-      </li>
-      <li>
-        <a href="./articles/se-agent-compare-rule.html">SE転職エージェントの正しい選び方（総合型vs特化型）</a>
-        <span>2社併用ルールと初回面談で聞くべき3質問を整理</span>
-      </li>
-      <li>
-        <a href="./articles/ses-escape-signs.html">下流SE・SESから抜け出せない人の特徴と脱出ルート</a>
-        <span>35歳の分岐点までに確保しておきたい2つの逃げ道</span>
-      </li>
-    </ul>
+    <div class="column-grid">
+      <a href="./articles/se-bluecollar-dx.html" class="column-card">
+        <span class="column-cat">AI代替・現場DX</span>
+        <div class="column-title">SEがAI時代に転職すべきブルーカラー・現場DX 3選</div>
+        <div class="column-excerpt">施工管理DX・データセンター物理保守・大手工場の設備保全を、SEの転用スキル目線で比較解説。</div>
+        <span class="column-more">記事を読む »</span>
+      </a>
+      <a href="./articles/sier-salary-gensen-hack.html" class="column-card">
+        <span class="column-cat">SE年収UP</span>
+        <div class="column-title">SEが転職1年前にやるべき「源泉徴収票ハック」</div>
+        <div class="column-excerpt">SIerから外資系コンサルへ年収2段階アップした実体験ベースで年収交渉の裏側を公開。</div>
+        <span class="column-more">記事を読む »</span>
+      </a>
+      <a href="./articles/se-agent-compare-rule.html" class="column-card">
+        <span class="column-cat">エージェント攻略</span>
+        <div class="column-title">SE転職エージェントの正しい選び方（総合型vs特化型）</div>
+        <div class="column-excerpt">レスが遅いハズレ担当を避け、当たり担当だけを残す2社併用ルールと3つの質問。</div>
+        <span class="column-more">記事を読む »</span>
+      </a>
+      <a href="./articles/ses-escape-signs.html" class="column-card">
+        <span class="column-cat">下流SES脱出</span>
+        <div class="column-title">下流SE・SESから抜け出せない人の特徴と脱出ルート</div>
+        <div class="column-excerpt">AIの尻拭いだけの「関所SE」になる前に、35歳の分岐点までに確保すべき2つの逃げ道。</div>
+        <span class="column-more">記事を読む »</span>
+      </a>
+    </div>
+
+    <!-- 6. サラタメ式クロージング（まとめ → 結論ボックス → 大事な注意点 → 最後の一押し） -->
+    <h2 id="summary">6. まとめ｜結局どれを使えばいい？</h2>
+
+    <p>ここまで読んでくれてありがとう。</p>
+    <p class="closing-lead">いろいろ細かいこと言ったが、⇩結局コレだ⇩</p>
+
+    <div class="conclusion-box">
+      <div class="conclusion-head">結論｜勝ち逃げSEおすすめの転職サービス4選</div>
+      <div class="conclusion-body">
+        <div class="conclusion-note">※もちろんすべて完全無料。今すぐ辞める必要はない。</div>
+        <div class="conclusion-group">
+          <div class="conclusion-group-title">◆ A. 現場DX（製造・設備・建設） ◆</div>
+          <ul class="conclusion-links">
+            <li>① <a href="https://koujoukyujin.world/" target="_blank" rel="noopener noreferrer nofollow">工場求人ワールド（公式サイト）</a>：未経験OK・寮費無料で手堅く貯めたいなら</li>
+            <li>② <a href="https://build-job.jp/" target="_blank" rel="noopener noreferrer nofollow">ビルドジョブ（公式サイト）</a>：施工管理DXで年収600〜800万圏を狙うなら</li>
+          </ul>
+        </div>
+        <div class="conclusion-group">
+          <div class="conclusion-group-title">◆ B. 上流SE・スカウト ◆</div>
+          <ul class="conclusion-links">
+            <li>③ <a href="https://career.levtech.jp/" target="_blank" rel="noopener noreferrer nofollow">レバテックキャリア（公式サイト）</a>：下流SESから社内SE・上流で単価を上げるなら</li>
+            <li>④ <a href="https://levtech-direct.jp/" target="_blank" rel="noopener noreferrer nofollow">レバテックダイレクト（公式サイト）</a>：まずは面談なしで提示年収を見てみたいなら</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="caution-box">
+      <div class="caution-head">！ 最後に大事な注意点</div>
+      <div class="caution-body">
+        <p><span class="marker">中途の優良枠・ポテンシャル枠は早い者勝ち（特に35歳が分岐点）</span>だ。</p>
+        <p>「いつかやろう」で先延ばしにして、AIに仕事を奪われてから慌てて動いても遅い。今すぐ辞める必要はないから、まずは上のA・Bから1つずつ60秒で登録して、<strong>自分の市場価値と逃げ道だけ今日中に確認しておけ</strong>。</p>
+      </div>
+    </div>
+
+    <!-- クロージング挿絵：一歩踏み出すSE -->
+    <div class="editorial-illust">
+      <img src="./img/illust_closing_action.jpg" alt="まずは一歩踏み出して自分の市場価値を確認するSE" />
+    </div>
+
+    <div class="cta-area">
+      <a href="#compare" class="cta-btn">
+        もう一度おすすめ4選の比較表へ戻る ↑
+      </a>
+      <span class="cta-caption">迷ったら「工場求人ワールド」または「レバテックダイレクト」から相場確認が最短だ</span>
+    </div>
 
     <!-- フッター -->
     <footer>
@@ -971,11 +1053,11 @@
   </main>
 
   <script>
-    document.querySelectorAll(".cta-btn").forEach((btn, idx) => {
+    document.querySelectorAll(".cta-btn, .conclusion-links a").forEach((btn, idx) => {
       btn.addEventListener("click", () => {
         const params = new URLSearchParams(window.location.search);
         const src = params.get("src") || "direct";
-        const label = btn.closest(".service-section")?.querySelector(".service-h3")?.textContent?.trim() || "cta_" + idx;
+        const label = btn.textContent?.trim() || "cta_" + idx;
         if (typeof window.gtag === "function") {
           window.gtag("event", "asp_cta_click", {
             event_category: "affiliate",
