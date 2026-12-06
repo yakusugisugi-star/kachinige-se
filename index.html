@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>勝ち逃げSEちゃんねる公式まとめ｜AIに奪われる前に逃げ道を確保する転職比較【2027年版】</title>
-  <meta name="description" content="勝ち逃げSEちゃんねる公式まとめページ。いきなり辞める必要なし。AI代替ゼロの現場DX（製造・設備・建設）から、上流SE・発注側・スカウト型まで現役SE向けの厳選エージェントを比較。" />
+  <title>勝ち逃げSEちゃんねる公式まとめ｜現役SEの逃げ道4社比較【2027年最新】</title>
+  <meta name="description" content="勝ち逃げSEちゃんねる公式まとめページ。迷ったらここだけ確認。AI代替ゼロの現場DX（製造・設備・建設）から、上流SE・発注側・スカウト型まで現役SE向けの厳選4社をスペック表で一発比較。" />
   <!-- ▼ GA4アクセス解析（測定IDを取得したら G-XXXXXXXXXX を差し替えて有効化） -->
   <!--
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
@@ -17,10 +17,10 @@
   -->
   <style>
     :root {
-      --bg: #0b1120;
-      --surface: #111827;
-      --card: #1e293b;
-      --border: #334155;
+      --bg: #070b14;
+      --surface: #0f172a;
+      --card: #162033;
+      --border: #2c3b55;
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #facc15;
@@ -36,6 +36,10 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
       background-color: var(--bg);
@@ -46,15 +50,14 @@
       min-height: 100vh;
     }
 
-    /* ページ全体・文字の後ろに大きく配置する固定透かし背景 */
+    /* ページ全体の控えめ透かし背景 */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
       z-index: -2;
       background: url("./icon.jpg") center 20% / cover no-repeat;
-      opacity: 0.14;
-      filter: contrast(1.08) saturate(0.9);
+      opacity: 0.1;
       pointer-events: none;
     }
 
@@ -63,64 +66,59 @@
       position: fixed;
       inset: 0;
       z-index: -1;
-      background: radial-gradient(
-        circle at 50% 28%,
-        rgba(11, 17, 32, 0.35) 0%,
-        rgba(11, 17, 32, 0.78) 65%,
-        rgba(11, 17, 32, 0.94) 100%
-      );
+      background: linear-gradient(180deg, rgba(7, 11, 20, 0.72) 0%, rgba(7, 11, 20, 0.92) 55%, rgba(7, 11, 20, 0.98) 100%);
       pointer-events: none;
     }
 
     .container {
-      max-width: 680px;
+      max-width: 720px;
       margin: 0 auto;
-      padding: 0 16px 64px;
+      padding: 0 14px 64px;
     }
 
     .pr-bar {
-      background: rgba(2, 6, 23, 0.92);
+      background: #020617;
       color: var(--muted);
       font-size: 11px;
       text-align: center;
-      padding: 8px 12px;
+      padding: 7px 12px;
       border-bottom: 1px solid var(--border);
     }
 
-    /* ファーストビュー */
+    /* ファーストビュー（動画と世界観を統一した直角・高コントラスト） */
     .hero {
-      position: relative;
-      padding: 30px 8px 18px;
+      padding: 24px 6px 16px;
       text-align: center;
-      text-shadow: 0 2px 14px rgba(2, 6, 23, 0.9);
+    }
+
+    .hero-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface);
+      border: 2px solid var(--accent);
+      padding: 6px 14px;
+      margin-bottom: 12px;
     }
 
     .hero-avatar {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
+      width: 40px;
+      height: 40px;
       object-fit: cover;
       border: 2px solid var(--accent);
-      box-shadow: 0 6px 22px rgba(250, 204, 21, 0.35);
-      margin-bottom: 10px;
     }
 
     .hero-badge {
-      display: inline-block;
-      background: rgba(250, 204, 21, 0.16);
-      color: var(--accent);
-      border: 1px solid rgba(250, 204, 21, 0.45);
       font-size: 12px;
-      font-weight: 800;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
+      font-weight: 900;
+      color: var(--accent);
+      letter-spacing: 0.04em;
     }
 
     .hero h1 {
-      font-size: 23px;
+      font-size: 24px;
       font-weight: 900;
-      line-height: 1.35;
+      line-height: 1.32;
       margin-bottom: 10px;
     }
 
@@ -128,43 +126,199 @@
       color: var(--accent);
     }
 
-    .hero p {
+    .hero-sub {
       font-size: 13.5px;
-      color: #cbd5e1;
+      color: #e2e8f0;
+      background: var(--surface);
+      border-left: 4px solid var(--accent);
+      padding: 10px 12px;
+      text-align: left;
+      margin: 12px 0 14px;
     }
 
-    /* 3行セルフ危険度チェック（自分事化トリガー） */
+    /* ページ内ジャンプボタン（常時表示前提で迷わせない） */
+    .jump-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .jump-btn {
+      display: block;
+      text-decoration: none;
+      background: var(--card);
+      color: #ffffff;
+      border: 2px solid var(--blue);
+      padding: 11px 8px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 900;
+      line-height: 1.35;
+    }
+
+    .jump-btn.field {
+      border-color: var(--accent);
+    }
+
+    .jump-btn small {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 3px;
+    }
+
+    .jump-btn:not(.field) small {
+      color: var(--blue);
+    }
+
+    /* セクション見出し */
+    .section-heading {
+      font-size: 17px;
+      font-weight: 900;
+      margin: 24px 0 10px;
+      padding: 6px 12px;
+      background: var(--surface);
+      border-left: 5px solid var(--accent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-heading.blue {
+      border-left-color: var(--blue);
+    }
+
+    /* 4社一発スペック比較表（SE向け即決UI） */
+    .spec-wrap {
+      overflow-x: auto;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      margin-bottom: 18px;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      min-width: 520px;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .spec-table th:last-child,
+    .spec-table td:last-child {
+      border-right: none;
+    }
+
+    .spec-table th {
+      background: #020617;
+      color: var(--accent);
+      font-weight: 900;
+      font-size: 11.5px;
+    }
+
+    .spec-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 6px;
+      font-size: 10.5px;
+      font-weight: 900;
+      background: rgba(250, 204, 21, 0.16);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+
+    .pill.blue {
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--blue);
+      border-color: var(--blue);
+    }
+
+    .mini-cta {
+      display: inline-block;
+      background: var(--cta);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 6px 10px;
+      white-space: nowrap;
+    }
+
+    /* 2社併用ルール＆初回面談で聞くべき3質問（L02一次情報連動） */
+    .strategy-box {
+      background: var(--surface);
+      border: 2px solid var(--danger);
+      padding: 14px 14px;
+      margin-bottom: 20px;
+    }
+
+    .strategy-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #fca5a5;
+      margin-bottom: 8px;
+    }
+
+    .strategy-lead {
+      font-size: 12.5px;
+      color: #e2e8f0;
+      margin-bottom: 10px;
+    }
+
+    .strategy-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+    }
+
+    .strategy-list li {
+      background: rgba(255, 255, 255, 0.04);
+      padding: 7px 10px;
+      border-left: 3px solid var(--accent);
+    }
+
+    /* 3行セルフ危険度チェック */
     .check-box {
-      background: rgba(17, 24, 39, 0.88);
-      backdrop-filter: blur(6px);
-      border: 1px solid rgba(239, 68, 68, 0.55);
-      border-radius: 14px;
-      padding: 16px;
-      margin: 16px 0 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 14px;
+      margin-bottom: 20px;
     }
 
     .check-title {
       font-size: 13px;
       font-weight: 900;
-      color: #fca5a5;
-      margin-bottom: 10px;
+      color: var(--accent);
+      margin-bottom: 8px;
     }
 
     .check-list {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
     }
 
     .check-item {
       display: flex;
       align-items: flex-start;
-      gap: 10px;
-      font-size: 13px;
+      gap: 9px;
+      font-size: 12.5px;
       color: #f1f5f9;
-      background: rgba(255, 255, 255, 0.04);
-      padding: 9px 11px;
-      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.03);
+      padding: 8px 10px;
       cursor: pointer;
     }
 
@@ -177,109 +331,16 @@
     }
 
     .check-alert {
-      margin-top: 10px;
+      margin-top: 9px;
       font-size: 12.5px;
       font-weight: 800;
       color: var(--accent);
-      background: rgba(250, 204, 21, 0.12);
+      background: rgba(250, 204, 21, 0.1);
       border-left: 4px solid var(--accent);
       padding: 8px 10px;
-      border-radius: 6px;
     }
 
-    /* 3行ミニ比較表（SE向けの即決スペック表） */
-    .mini-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 20px;
-      font-size: 12px;
-      background: rgba(17, 24, 39, 0.88);
-      backdrop-filter: blur(6px);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-    }
-
-    .mini-table th,
-    .mini-table td {
-      padding: 10px 8px;
-      border-bottom: 1px solid var(--border);
-      text-align: left;
-    }
-
-    .mini-table th {
-      background: rgba(2, 6, 23, 0.75);
-      color: var(--accent);
-      font-weight: 800;
-    }
-
-    .mini-table tr:last-child td {
-      border-bottom: none;
-    }
-
-    /* 2択タイプ診断タブ */
-    .switcher-box {
-      background: rgba(17, 24, 39, 0.86);
-      backdrop-filter: blur(6px);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 14px;
-      margin-bottom: 20px;
-    }
-
-    .switcher-title {
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--blue);
-      text-align: center;
-      margin-bottom: 10px;
-    }
-
-    .tabs {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .tab-btn {
-      background: var(--card);
-      color: var(--muted);
-      border: 2px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 8px;
-      font-size: 13px;
-      font-weight: 800;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      text-align: center;
-      line-height: 1.35;
-    }
-
-    .tab-btn.active {
-      background: rgba(56, 189, 248, 0.16);
-      color: #ffffff;
-      border-color: var(--blue);
-      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.3);
-    }
-
-    .tab-btn small {
-      display: block;
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--accent);
-      margin-top: 4px;
-    }
-
-    /* セクション見出し */
-    .section-heading {
-      font-size: 17px;
-      font-weight: 900;
-      margin: 22px 0 12px;
-      padding-left: 12px;
-      border-left: 4px solid var(--accent);
-    }
-
-    /* エージェントカード */
+    /* エージェントカード（直角統一・同役割寸法統一） */
     .agent-list {
       display: flex;
       flex-direction: column;
@@ -287,16 +348,13 @@
     }
 
     .agent-card {
-      background: rgba(30, 41, 59, 0.88);
-      backdrop-filter: blur(6px);
-      border: 1px solid var(--border);
-      border-radius: 16px;
+      background: var(--card);
+      border: 2px solid var(--border);
       padding: 18px 16px;
-      position: relative;
     }
 
     .agent-card.featured {
-      border: 2px solid var(--accent);
+      border-color: var(--accent);
     }
 
     .card-top {
@@ -305,6 +363,7 @@
       justify-content: space-between;
       gap: 8px;
       margin-bottom: 8px;
+      flex-wrap: wrap;
     }
 
     .rank-tag {
@@ -312,17 +371,16 @@
       color: #0f172a;
       font-size: 11px;
       font-weight: 900;
-      padding: 3px 10px;
-      border-radius: 6px;
+      padding: 3px 9px;
     }
 
     .type-tag {
       font-size: 11px;
       color: var(--blue);
       background: rgba(56, 189, 248, 0.12);
-      padding: 3px 8px;
-      border-radius: 6px;
-      font-weight: 700;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 2px 8px;
+      font-weight: 800;
     }
 
     .agent-name {
@@ -339,9 +397,9 @@
 
     .merit-list {
       list-style: none;
-      background: rgba(15, 23, 42, 0.72);
-      border-radius: 12px;
-      padding: 12px 13px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 11px 12px;
       margin-bottom: 14px;
       display: flex;
       flex-direction: column;
@@ -355,12 +413,22 @@
       font-weight: 900;
     }
 
-    .micro-copy {
-      text-align: center;
-      font-size: 12px;
-      font-weight: 800;
+    /* CTA直前3点安心バッジ */
+    .trust-badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .trust-badges span {
+      font-size: 11px;
+      font-weight: 900;
       color: var(--accent);
-      margin-bottom: 6px;
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      padding: 2px 8px;
     }
 
     .cta-btn {
@@ -373,14 +441,13 @@
       font-size: 15.5px;
       font-weight: 900;
       padding: 15px 14px;
-      border-radius: 12px;
-      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.38);
-      transition: transform 0.15s ease, background 0.15s ease;
+      border: 2px solid #4ade80;
+      box-shadow: 0 5px 18px rgba(22, 163, 74, 0.35);
+      transition: background 0.15s ease;
     }
 
     .cta-btn:hover {
       background: var(--cta-hover);
-      transform: translateY(-1px);
     }
 
     .cta-note {
@@ -391,23 +458,17 @@
       margin-top: 7px;
     }
 
-    .hidden {
-      display: none;
-    }
-
     /* FAQ */
     .faq-item {
-      background: rgba(17, 24, 39, 0.88);
-      backdrop-filter: blur(6px);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 15px;
+      padding: 14px;
       margin-bottom: 10px;
     }
 
     .faq-q {
       font-size: 13.5px;
-      font-weight: 800;
+      font-weight: 900;
       color: var(--accent);
       margin-bottom: 5px;
     }
@@ -417,10 +478,10 @@
       color: #cbd5e1;
     }
 
-    /* フッター（ASP審査対応：運営者情報・免責事項） */
+    /* フッター（ASP審査対応） */
     footer {
-      margin-top: 36px;
-      padding-top: 20px;
+      margin-top: 32px;
+      padding-top: 18px;
       border-top: 1px solid var(--border);
       font-size: 11.5px;
       color: var(--muted);
@@ -444,105 +505,119 @@
 
   <div class="container">
     <header class="hero">
-      <img src="./icon.jpg" alt="勝ち逃げSEちゃんねる" class="hero-avatar" /><br />
-      <div class="hero-badge">勝ち逃げSEちゃんねる 公式まとめ</div>
-      <h1>動画を見て<span>「俺のことだ…」</span>と<br>少しでもゾッとしたSEへ</h1>
-      <p>
-        いきなり会社を辞める必要はありません。<br>
-        手遅れになる前に、まずは<strong>「自分の市場価値」と「逃げ道のリアルな相場」だけ</strong>無料で偵察しておきましょう。
-      </p>
+      <div class="hero-top">
+        <img src="./icon.jpg" alt="勝ち逃げSEちゃんねる" class="hero-avatar" />
+        <div class="hero-badge">勝ち逃げSEちゃんねる 公式まとめ【2027年版】</div>
+      </div>
+      <h1>迷ったらここだけ確認｜<br><span>現役SEの逃げ道4社</span> 徹底比較</h1>
+      <div class="hero-sub">
+        <strong>結論：</strong>いきなり辞める必要はありません。まずは<strong>「A. 現場DX」から1社＋「B. 上流SE・スカウト」から1社の計2社</strong>を無料で並べて比較するだけで、自分のリアルな年収相場と逃げ道がはっきり見えます。
+      </div>
+      <nav class="jump-grid" aria-label="逃げ道ルート移動">
+        <a href="#sec-field" class="jump-btn field">
+          A. 現場DX（製造・設備・建設）へ ↓
+          <small>未経験OK・AI代替ほぼゼロ</small>
+        </a>
+        <a href="#sec-it" class="jump-btn">
+          B. 上流SE・発注側・スカウトへ ↓
+          <small>SE経験を活かして単価UP</small>
+        </a>
+      </nav>
     </header>
 
-    <!-- 3行セルフ危険度チェック -->
-    <section class="check-box">
-      <div class="check-title">▼ 1つでも当てはまったら「今すぐ偵察」推奨</div>
-      <div class="check-list">
-        <label class="check-item">
-          <input type="checkbox" class="risk-check" />
-          <span>単純実装・保守・ボタンポチポチ作業が業務の大半を占めている</span>
-        </label>
-        <label class="check-item">
-          <input type="checkbox" class="risk-check" />
-          <span>内心「自分の仕事、あと数年でAIに置き換わるかも」と焦っている</span>
-        </label>
-        <label class="check-item">
-          <input type="checkbox" class="risk-check" />
-          <span>2年以上基本給が上がっていない、または生活残業に頼っている</span>
-        </label>
-      </div>
-      <div class="check-alert" id="risk-msg">
-        💡 まずは「現場DXルート」と「上流SE・発注側ルート」のどちらか1社を無料確認するだけで、逃げ道の相場が一気に明確になります。
-      </div>
+    <!-- 4社一発スペック比較表（常時表示） -->
+    <h2 class="section-heading">まず一目で比較｜現役SE向け 厳選4社スペック表</h2>
+    <div class="spec-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>サービス名</th>
+            <th>ルート</th>
+            <th>面談</th>
+            <th>一番向いているSE</th>
+            <th>公式確認</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>工場求人ワールド</strong></td>
+            <td><span class="pill">A. 現場DX</span></td>
+            <td>簡単確認</td>
+            <td>PC疲れ・寮/社宅付きで手堅く貯めたい</td>
+            <td><a href="#card-world" class="mini-cta">詳細へ ↓</a></td>
+          </tr>
+          <tr>
+            <td><strong>ビルドジョブ</strong></td>
+            <td><span class="pill">A. 現場DX</span></td>
+            <td>オンライン</td>
+            <td>施工管理DXで年収600〜800万圏を狙いたい</td>
+            <td><a href="#card-build" class="mini-cta">詳細へ ↓</a></td>
+          </tr>
+          <tr>
+            <td><strong>レバテックキャリア</strong></td>
+            <td><span class="pill blue">B. 上流SE</span></td>
+            <td>オンライン</td>
+            <td>下流SES脱出・社内SE/上流で単価を上げたい</td>
+            <td><a href="#card-levcareer" class="mini-cta">詳細へ ↓</a></td>
+          </tr>
+          <tr>
+            <td><strong>レバテックダイレクト</strong></td>
+            <td><span class="pill blue">B. スカウト</span></td>
+            <td><strong>不要</strong></td>
+            <td>まず面談なしで自分のオファー年収を見たい</td>
+            <td><a href="#card-levdirect" class="mini-cta">詳細へ ↓</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 動画一次情報（L02）連動：なぜ2社併用なのか -->
+    <section class="strategy-box">
+      <div class="strategy-title">▼ ハズレ担当で損しない「2社併用ルール」＆初回面談で聞くべき3質問</div>
+      <p class="strategy-lead">
+        中途採用の優良枠は早い者勝ち。1社だけだと「レスが遅いハズレ担当」に当たっても気づけません。<strong>最低2社を並べて、レスの速さと提案の幅（縦・横・斜め）で当たり担当を見極める</strong>のが鉄則です。
+      </p>
+      <ul class="strategy-list">
+        <li><strong>質問①：</strong>「自分の今の経歴で、現実的に狙える年収レンジと上位ポジションは？」</li>
+        <li><strong>質問②：</strong>「紹介企業の直近の残業実態・定着率・開発体制（AI活用有無）は？」</li>
+        <li><strong>質問③：</strong>「希望職種以外に、自分のスキルが高く評価される隣接業界の求人は？」</li>
+      </ul>
     </section>
 
-    <!-- 3行ミニ比較表 -->
-    <table class="mini-table">
-      <thead>
-        <tr>
-          <th>逃げ道ルート</th>
-          <th>AI代替耐性</th>
-          <th>向いている人</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>A. 現場DX（製造・設備・建設）</strong></td>
-          <td><strong>◎ ほぼゼロ</strong></td>
-          <td>コード疲れ・SE経験を活かして高待遇の物理インフラ側へ移りたい人</td>
-        </tr>
-        <tr>
-          <td><strong>B. 上流SE・発注側・スカウト</strong></td>
-          <td><strong>○ 高め</strong></td>
-          <td>まずは今のSE経験で「いくらオファーが来るか」相場を知りたい人</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <!-- 2択タイプ診断タブ -->
-    <section class="switcher-box">
-      <div class="switcher-title">▼ 確認したい逃げ道ルートをタップしてください</div>
-      <div class="tabs">
-        <button class="tab-btn active" id="btn-field" onclick="switchTab('field')">
-          A. 現場DX（製造・設備）<br>物理インフラへ逃げる
-          <small>未経験OK・AI代替ゼロ</small>
-        </button>
-        <button class="tab-btn" id="btn-it" onclick="switchTab('it')">
-          B. IT経験を活かして<br>上流SE・発注側へ移る
-          <small>登録60秒・高単価オファー</small>
-        </button>
-      </div>
-    </section>
-
-    <!-- A: 現場DX（製造・設備・建設） -->
-    <section id="panel-field">
-      <h2 class="section-heading">A. 現場DX（製造・設備・建設）の厳選ルート</h2>
+    <!-- A: 現場DX（常時表示） -->
+    <section id="sec-field">
+      <h2 class="section-heading">A. 現場DX（製造・設備・建設）の厳選2社</h2>
       <div class="agent-list">
 
-        <article class="agent-card featured">
+        <article class="agent-card featured" id="card-world">
           <div class="card-top">
-            <span class="rank-tag">未経験OK No.1</span>
-            <span class="type-tag">工場・製造・設備系（19〜49歳）</span>
+            <span class="rank-tag">未経験OK・待遇重視 No.1</span>
+            <span class="type-tag">製造・半導体・設備保全（19〜49歳）</span>
           </div>
           <h3 class="agent-name">工場求人ワールド（製造・設備保全特化）</h3>
           <p class="agent-catch">
-            「パソコン前から解放されたい」「社宅・高待遇で資産を貯めたい」現役SE・ホワイトカラーに人気。未経験歓迎の大手メーカー・半導体・設備求人が豊富です。
+            「パソコン前から解放されたい」「社宅・高待遇で資産を貯めたい」現役SEに人気。未経験歓迎の大手メーカー・半導体・設備求人が豊富です。
           </p>
           <ul class="merit-list">
             <li>未経験OK・年間休日120日以上・寮や社宅付きの高待遇求人が多数</li>
-            <li>手順遵守・異常切り分けなど現役SEの強みが現場でそのまま活きる</li>
+            <li>手順遵守・障害切り分けなど下流SEの強みが現場でそのまま評価される</li>
             <li>Web応募後の簡単な電話確認だけで自分に合う条件をすぐ把握できる</li>
           </ul>
-          <div class="micro-copy">＼ まずは未経験OKの好条件求人だけ無料チェック ／</div>
+          <div class="trust-badges">
+            <span>完全無料</span>
+            <span>入力60秒</span>
+            <span>今すぐ転職不要</span>
+          </div>
           <!-- ASP承認後（s00000026992001）hrefをアフィリエイトリンクへ差し替え -->
           <a href="https://www.worldintec.co.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
-            製造・設備系の高待遇求人を無料で見てみる ▶
+            製造・設備系の高待遇求人を無料で確認する ▶
           </a>
           <span class="cta-note">※利用完全無料／まずは条件確認・逃げ道確保から</span>
         </article>
 
-        <article class="agent-card">
+        <article class="agent-card" id="card-build">
           <div class="card-top">
-            <span class="rank-tag">高年収狙い No.2</span>
+            <span class="rank-tag">高年収・DX狙い No.2</span>
             <span class="type-tag">建設・施工管理DX特化</span>
           </div>
           <h3 class="agent-name">ビルドジョブ（建設業界特化エージェント）</h3>
@@ -554,7 +629,11 @@
             <li>業界専任のアドバイザーからリアルな労働実態・年収相場を聞ける</li>
             <li>オンライン無料面談で「自分の経歴でいくら狙えるか」が明確になる</li>
           </ul>
-          <div class="micro-copy">＼ まずは逃げ道確認から・自分の年収相場をチェック ／</div>
+          <div class="trust-badges">
+            <span>完全無料</span>
+            <span>オンライン面談</span>
+            <span>非公開求人あり</span>
+          </div>
           <!-- ASP承認後（s00000024757004）hrefをアフィリエイトリンクへ差し替え -->
           <a href="https://build-job.com/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
             建設・施工管理DXの非公開求人を無料確認する ▶
@@ -565,26 +644,30 @@
       </div>
     </section>
 
-    <!-- B: 上流SE・発注側・スカウト市場価値確認 -->
-    <section id="panel-it" class="hidden">
-      <h2 class="section-heading">B. 下流SES脱出・上流SE／発注側の厳選ルート</h2>
+    <!-- B: 上流SE・発注側・スカウト（常時表示） -->
+    <section id="sec-it">
+      <h2 class="section-heading blue">B. 下流SES脱出・上流SE／スカウトの厳選2社</h2>
       <div class="agent-list">
 
-        <article class="agent-card featured">
+        <article class="agent-card featured" id="card-levcareer">
           <div class="card-top">
-            <span class="rank-tag">現役SE定番 No.1</span>
-            <span class="type-tag">ITエンジニア専門・上流SE/社内SE</span>
+            <span class="rank-tag">現役SE王道 No.1</span>
+            <span class="type-tag">IT専門特化・上流SE/社内SE</span>
           </div>
           <h3 class="agent-name">レバテックキャリア（IT・Webエンジニア専門）</h3>
           <p class="agent-catch">
-            下流SESやポチポチ運用から抜け出し、事業会社の社内SE・PM・ITコンサル側へ移るなら王道。業界最大級の求人数で、自分のリアルな年収相場を一発で把握できます。
+            下流SESやポチポチ運用から抜け出し、事業会社の社内SE・PM・上流側へ移るなら王道。特化型ならではのスピード感と個社別面接対策が強みです。
           </p>
           <ul class="merit-list">
             <li>IT専門アドバイザーが企業の残業・開発体制のリアルまで把握</li>
             <li>Web登録＋簡単な経歴入力だけで市場価値と非公開求人がわかる</li>
             <li>年収アップ実績が豊富で、上流・発注側ポジションの求人が充実</li>
           </ul>
-          <div class="micro-copy">＼ 登録60秒・まずは自分のリアルな市場価値だけ査定 ／</div>
+          <div class="trust-badges">
+            <span>完全無料</span>
+            <span>登録60秒</span>
+            <span>個社別の面接対策</span>
+          </div>
           <!-- ASP承認後（s00000011866006）hrefをアフィリエイトリンクへ差し替え -->
           <a href="https://career.levtech.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
             無料でIT市場価値と非公開求人をチェックする ▶
@@ -592,10 +675,10 @@
           <span class="cta-note">※完全無料／まずは逃げ道確認・情報収集から利用OK</span>
         </article>
 
-        <article class="agent-card">
+        <article class="agent-card" id="card-levdirect">
           <div class="card-top">
-            <span class="rank-tag">相場確認 No.2</span>
-            <span class="type-tag">面談不要・スカウト型</span>
+            <span class="rank-tag">面談なしで相場確認 No.2</span>
+            <span class="type-tag">面談不要・ITスカウト型</span>
           </div>
           <h3 class="agent-name">レバテックダイレクト（ITスカウト転職）</h3>
           <p class="agent-catch">
@@ -606,7 +689,11 @@
             <li>現職を続けながら「いつでも逃げられるカード」を手元に持てる</li>
             <li>気になるスカウトだけカジュアル面談で話を聞けるからノーリスク</li>
           </ul>
-          <div class="micro-copy">＼ 面談なし＆登録だけ・届く年収オファーを確認 ／</div>
+          <div class="trust-badges">
+            <span>完全無料</span>
+            <span>面談不要</span>
+            <span>現職ブロック機能あり</span>
+          </div>
           <!-- ASP承認後（s00000011866029）hrefをアフィリエイトリンクへ差し替え -->
           <a href="https://direct.levtech.jp/" class="cta-btn" target="_blank" rel="noopener noreferrer nofollow">
             無料でスカウト登録して相場を見てみる ▶
@@ -614,6 +701,29 @@
           <span class="cta-note">※完全無料／現職バレ防止のブロック機能あり</span>
         </article>
 
+      </div>
+    </section>
+
+    <!-- 3行セルフ危険度チェック -->
+    <h2 class="section-heading">自分の今の危険度を3秒チェック</h2>
+    <section class="check-box">
+      <div class="check-title">▼ 1つでも当てはまるなら「今のうちに2社比較」が合理的</div>
+      <div class="check-list">
+        <label class="check-item">
+          <input type="checkbox" class="risk-check" />
+          <span>単純実装・保守・ボタンポチポチ作業が業務の大半を占めている</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" class="risk-check" />
+          <span>内心「自分の仕事、あと数年でAIに置き換わるかも」と焦っている</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" class="risk-check" />
+          <span>2年以上基本給が上がっていない、または他責・丸投げの現場で消耗している</span>
+        </label>
+      </div>
+      <div class="check-alert" id="risk-msg">
+        💡 上の4社から「A（現場DX）1社＋B（上流SE・スカウト）1社」を確認するだけで、逃げ道の相場が一気に明確になります。
       </div>
     </section>
 
@@ -651,38 +761,20 @@
   </div>
 
   <script>
-    function switchTab(type) {
-      const btnField = document.getElementById("btn-field");
-      const btnIt = document.getElementById("btn-it");
-      const panelField = document.getElementById("panel-field");
-      const panelIt = document.getElementById("panel-it");
-
-      if (type === "field") {
-        btnField.classList.add("active");
-        btnIt.classList.remove("active");
-        panelField.classList.remove("hidden");
-        panelIt.classList.add("hidden");
-      } else {
-        btnIt.classList.add("active");
-        btnField.classList.remove("active");
-        panelIt.classList.remove("hidden");
-        panelField.classList.add("hidden");
-      }
-    }
-
     document.querySelectorAll(".risk-check").forEach((cb) => {
       cb.addEventListener("change", () => {
         const count = document.querySelectorAll(".risk-check:checked").length;
         const msg = document.getElementById("risk-msg");
         if (count >= 2) {
-          msg.textContent = "🚨 要警戒（" + count + "項目該当）：手遅れになる前に、下のA・Bどちらか1社で今すぐ逃げ道の年収相場だけ確認しておきましょう。";
+          msg.textContent = "🚨 要警戒（" + count + "項目該当）：手遅れになる前に、上のA・Bから各1社で今すぐ逃げ道の年収相場だけ確認しておきましょう。";
         } else if (count === 1) {
           msg.textContent = "⚠️ 黄色信号（1項目該当）：今のうちに無料査定・スカウト登録で「いつでも逃げられるカード」を持っておくのが合理的です。";
         } else {
-          msg.textContent = "💡 まずは「現場DXルート」と「上流SE・発注側ルート」のどちらか1社を無料確認するだけで、逃げ道の相場が一気に明確になります。";
+          msg.textContent = "💡 上の4社から「A（現場DX）1社＋B（上流SE・スカウト）1社」を確認するだけで、逃げ道の相場が一気に明確になります。";
         }
       });
     });
+
     document.querySelectorAll(".cta-btn").forEach((btn, idx) => {
       btn.addEventListener("click", () => {
         const params = new URLSearchParams(window.location.search);
