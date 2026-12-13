@@ -33,3 +33,8 @@
 - コラム④（下流SE・SES脱出ルート）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-escape-signs.html
 - コラム⑤（下流SEの逃げ道 Tier表）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-career-tier-guide.html
 - コラム⑥（SES倒産ラッシュと逃げ道）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-bankrupt-escape-guide.html
+- コラム⑦（30代・下流SESの35歳の壁）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-35-age-wall.html
+- コラム⑧（高還元SESの罠）: https://yakusugisugi-star.github.io/kachinige-se/articles/high-return-ses-trap.html
+- コラム⑨（SESから社内SEへの職務経歴書）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-to-inhouse-se-resume.html
+- コラム⑩（SIerから外資コンサルへの転職手順）: https://yakusugisugi-star.github.io/kachinige-se/articles/sier-to-foreign-consul.html
+- コラム⑪（下流SEの面接NG回答と言い換え）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-interview-ng-answers.html
