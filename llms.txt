@@ -32,3 +32,4 @@
 - コラム③（SE転職エージェント選び方・2社併用）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-agent-compare-rule.html
 - コラム④（下流SE・SES脱出ルート）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-escape-signs.html
 - コラム⑤（下流SEの逃げ道 Tier表）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-career-tier-guide.html
+- コラム⑥（SES倒産ラッシュと逃げ道）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-bankrupt-escape-guide.html
