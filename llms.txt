@@ -38,3 +38,12 @@
 - コラム⑨（SESから社内SEへの職務経歴書）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-to-inhouse-se-resume.html
 - コラム⑩（SIerから外資コンサルへの転職手順）: https://yakusugisugi-star.github.io/kachinige-se/articles/sier-to-foreign-consul.html
 - コラム⑪（下流SEの面接NG回答と言い換え）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-interview-ng-answers.html
+- コラム12（SES待機地獄）: https://yakusugisugi-star.github.io/kachinige-se/articles/ses-standby-hell-escape.html
+- コラム13（運用監視脱出）: https://yakusugisugi-star.github.io/kachinige-se/articles/ops-monitoring-se-escape.html
+- コラム14（メーカー現場DX）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-maker-dx-career.html
+- コラム15（データセンター）: https://yakusugisugi-star.github.io/kachinige-se/articles/datacenter-facility-se-salary.html
+- コラム16（工場・設備保全）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-to-factory-maintenance.html
+- コラム17（半導体・製造DX）: https://yakusugisugi-star.github.io/kachinige-se/articles/semiconductor-engineer-se.html
+- コラム18（自社開発 vs 社内SE）: https://yakusugisugi-star.github.io/kachinige-se/articles/inhouse-se-vs-web-dev.html
+- コラム19（転職のタイミング）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-delay-job-change-loss.html
+- コラム20（エージェント攻略）: https://yakusugisugi-star.github.io/kachinige-se/articles/it-agent-bad-rep-check.html
