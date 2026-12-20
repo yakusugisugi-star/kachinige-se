@@ -47,3 +47,8 @@
 - コラム18（自社開発 vs 社内SE）: https://yakusugisugi-star.github.io/kachinige-se/articles/inhouse-se-vs-web-dev.html
 - コラム19（転職のタイミング）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-delay-job-change-loss.html
 - コラム20（エージェント攻略）: https://yakusugisugi-star.github.io/kachinige-se/articles/it-agent-bad-rep-check.html
+- コラム21（評判・口コミ）: https://yakusugisugi-star.github.io/kachinige-se/articles/senavi-reputation.html
+- コラム22（評判・口コミ）: https://yakusugisugi-star.github.io/kachinige-se/articles/makersjob-reputation.html
+- コラム23（評判・口コミ）: https://yakusugisugi-star.github.io/kachinige-se/articles/techgo-reputation.html
+- コラム24（評判・口コミ）: https://yakusugisugi-star.github.io/kachinige-se/articles/koujoukyujin-reputation.html
+- コラム25（転職エージェント比較）: https://yakusugisugi-star.github.io/kachinige-se/articles/se-agent-compare-2027.html
