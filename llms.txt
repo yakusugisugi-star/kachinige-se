@@ -52,3 +52,8 @@
 - コラム23（評判・口コミ）: https://kachinige-se.com/articles/techgo-reputation.html
 - コラム24（評判・口コミ）: https://kachinige-se.com/articles/koujoukyujin-reputation.html
 - コラム25（転職エージェント比較）: https://kachinige-se.com/articles/se-agent-compare-2027.html
+- [下流SEが転職先選びで失敗・後悔する5つのパターンと回避策](https://kachinige-se.com/articles/se-job-change-failure-patterns.html): 下流SE・SESエンジニアが転職で失敗・後悔しやすい5つの典型パターン（名ばかり社内SE・別の多重下請け・高還元SESの待機リスク等）と、面接前に見抜く具体策を解説します。
+- [SES・運用監視から社内SEへの転職にポートフォリオは不要？受かる職務経歴書の作り方](https://kachinige-se.com/articles/ses-portfolio-not-needed.html): 下流SESや運用監視から社内SE・事業会社へ転職する際、ポートフォリオ（個人開発アプリ）は本当に必要なのか。現場の採用基準と、書類通過率を上げる職務経歴書の書き方を解説します。
+- [下流SES・テスト・運用から社内SEに転職できる人の共通点と現実ライン](https://kachinige-se.com/articles/inhouse-se-from-ses-reality.html): 下流SES・テスト・運用監視から事業会社の社内SEへ転職できる人の共通点と、書類通過率・年収の現実ラインを一次情報ベースで解説します。
+- [20代後半と30代前半で変わるSE転職の正解ルート｜年齢別の年収アップ戦略](https://kachinige-se.com/articles/se-career-strategy-20s-vs-30s.html): 20代後半と30代前半では、下流SE・SESからの転職戦略が大きく変わります。ポテンシャル枠と即戦力枠の違い、年齢別に狙うべき2つの逃げ道ルートを解説します。
+- [SEが年収を落とさず転職するベスト時期と、SESの引き止め・契約更新の乗り切り方](https://kachinige-se.com/articles/se-best-timing-to-quit.html): SE・SESエンジニアが年収を最大化して転職するためのベスト時期（求人ピーク・ボーナス・契約更新）と、SES特有の引き止めを回避して円満退職する手順を解説します。
